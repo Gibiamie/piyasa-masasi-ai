@@ -1,12 +1,12 @@
 {
   "report": {
-    "report_id": "2026-11-28-1828",
-    "generated_at": "2026-11-28T18:28:54.620306+04:00",
+    "report_id": "2026-11-29-1830",
+    "generated_at": "2026-11-29T18:30:52.047200+04:00",
     "timezone": "Asia/Muscat",
-    "window_start": "2026-11-27T18:28:54.620306+04:00",
-    "window_end": "2026-11-28T18:28:54.620306+04:00",
+    "window_start": "2026-11-28T18:30:52.047200+04:00",
+    "window_end": "2026-11-29T18:30:52.047200+04:00",
     "market_data_as_of": "2026-11-27",
-    "material_event_count": 31,
+    "material_event_count": 33,
     "company_count": 18,
     "headline_status": "MATERIAL_NEWS_FOUND",
     "data_mode": "automated_public_sources"
@@ -16,85 +16,85 @@
     "headline_en": "Daily company assessment of the tracking universe",
     "market_regime": "Çok şirketli günlük tarama",
     "market_regime_en": "Multi-company daily scan",
-    "dominant_theme": "DLR",
+    "dominant_theme": "AMD",
     "main_positive_driver": "Şirket bazında gelir, kapasite, sipariş ve stratejik uygulama",
     "main_positive_driver_en": "Company-specific revenue, capacity, orders and strategic execution",
     "main_risk": "Değerleme, finansman, döngü ve uygulama riski",
     "main_risk_en": "Valuation, financing, cycle and execution risk",
-    "summary": "18 şirket değerlendirildi; son 24 saatte 14 şirket için 31 önem eşiğini geçen gelişme bulundu.",
-    "summary_en": "18 companies were assessed; 31 developments concerning 14 companies passed the materiality threshold in the last 24 hours."
+    "summary": "18 şirket değerlendirildi; son 24 saatte 15 şirket için 33 önem eşiğini geçen gelişme bulundu.",
+    "summary_en": "18 companies were assessed; 33 developments concerning 15 companies passed the materiality threshold in the last 24 hours."
   },
   "events": [
     {
-      "event_id": "evt-ee6d82d7269c7f",
-      "primary_theme": "DLR",
+      "event_id": "evt-4b823027016686",
+      "primary_theme": "AMD",
       "related_themes": [],
       "companies": [
-        "DLR"
+        "AMD"
       ],
-      "headline": "DNB boosts 5G network capacity following RM5.2 billion financing - Traders Union",
-      "event_time": "2026-11-28T03:25:30+00:00",
-      "published_time": "2026-11-28T03:25:30+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884559+00:00",
+      "headline": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
+      "event_time": "2026-11-29T00:35:48+00:00",
+      "published_time": "2026-11-29T00:35:48+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620165+00:00",
       "facts": [
-        "DNB boosts 5G network capacity following RM5.2 billion financing - Traders Union"
+        "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey"
       ],
-      "why_it_matters": "Digital Realty yatırım tezinin ana sürücüleri: Yeni kiralama hacmi; Veri merkezi kapasitesi; Fonlama ve ortak girişimler.",
-      "why_it_matters_en": "Key drivers of the Digital Realty investment thesis: New leasing volume; Data-center capacity; Funding and joint ventures.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
+      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
+      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
+      "investment_meaning": "Araştırma görünümü pozitif yönde değişti; finansal etki ve değerleme teyit edilmelidir.",
+      "investment_meaning_en": "The research view improved; the financial impact and valuation must still be confirmed.",
+      "thesis_impact": "THESIS_STRENGTHENED",
       "research_view": {
-        "rating": "NEUTRAL",
+        "rating": "POSITIVE",
         "time_horizon": "Orta-Uzun vadeli",
         "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "summary": "Araştırma görünümü pozitif yönde değişti; finansal etki ve değerleme teyit edilmelidir.",
+        "summary_en": "The research view improved; the financial impact and valuation must still be confirmed.",
         "reasons": [
-          "Digital Realty için son 24 saatte önem filtresini geçen gelişme"
+          "AMD için son 24 saatte önem filtresini geçen gelişme"
         ],
         "reasons_en": [
-          "A development concerning Digital Realty passed the materiality filter in the last 24 hours"
+          "A development concerning AMD passed the materiality filter in the last 24 hours"
         ],
         "risks": [
-          "Faiz ve borç maliyeti",
-          "Arz ve kira rekabeti",
-          "Proje teslimat riski",
+          "Nvidia rekabeti",
+          "Brüt marj baskısı",
+          "Ürün geçiş riski",
           "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
         ],
         "risks_en": [
-          "Interest and debt costs",
-          "Supply and leasing competition",
-          "Project-delivery risk",
+          "Competition from Nvidia",
+          "Gross-margin pressure",
+          "Product-transition risk",
           "A headline alone does not fully measure the financial effect"
         ]
       },
-      "risk_badge": "ESTABLISHED",
+      "risk_badge": "GROWTH",
       "confidence": "MEDIUM",
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Traders Union",
-          "title": "DNB boosts 5G network capacity following RM5.2 billion financing - Traders Union",
-          "published_at": "2026-11-28T03:25:30+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX01qRDVNS3YtSVdXY1ZoYTFOVGxueHltWkN3VzVoX01sUU94cmFmVGpIQ0lYU3pZY2NqbHR4Qi1pQkRfY0o2a01xa29YQnlhMWJKZDhQMlpMUC1lLVN0R1JRUHZvVzNwRnBvUXZJY2ppM2o5amVZblk4Q1h0M1RLUVcycm9qWkNIS1Fja3BB?oc=5",
+          "publisher": "TradingKey",
+          "title": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
+          "published_at": "2026-11-29T00:35:48+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWgycWIzMXpJOU1OaWNtTm1HRll3eGFEcllxZ0htNzgyRVFyWWJ3VHl1NGJSQnBqbUd6RU1tcXVwVVNtM0pEUWhxcmwxa3k0NF9qU1N2dnJIY0NsV2I0ZWZoTzlWamNLVHJxdjhNeEVkYmMwUEl5dUlLRVU3eHI0MDB6Y1NBLXMtRGctcDhzV3NuQ3FFa1dFbTFJNXVJemsxU2FSaDhZQXRWNVpMS3pLWVV2WGVLVTRkT0E?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-ddec2fa3c041d6",
+      "event_id": "evt-6cb87846bde3af",
       "primary_theme": "MRVL",
       "related_themes": [],
       "companies": [
         "MRVL"
       ],
-      "headline": "Marvell Is Now Worth About as Much as Its $115 Billion Lumentum Deal, With $117.93 the Floor Before Earnings - TradingKey",
-      "event_time": "2026-11-28T12:04:14+00:00",
-      "published_time": "2026-11-28T12:04:14+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884600+00:00",
+      "headline": "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report - TradingKey",
+      "event_time": "2026-11-28T16:40:37+00:00",
+      "published_time": "2026-11-28T16:40:37+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620227+00:00",
       "facts": [
-        "Marvell Is Now Worth About as Much as Its $115 Billion Lumentum Deal, With $117.93 the Floor Before Earnings - TradingKey"
+        "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report - TradingKey"
       ],
       "why_it_matters": "Marvell Technology yatırım tezinin ana sürücüleri: Özel AI silikon siparişleri; Veri merkezi ağ ve optik talebi; Müşteri programlarının ölçeklenmesi.",
       "why_it_matters_en": "Key drivers of the Marvell Technology investment thesis: Custom AI silicon orders; Data-center networking and optical demand; Scaling of customer programs.",
@@ -132,29 +132,29 @@
         {
           "source_type": "SECONDARY_NEWS",
           "publisher": "TradingKey",
-          "title": "Marvell Is Now Worth About as Much as Its $115 Billion Lumentum Deal, With $117.93 the Floor Before Earnings - TradingKey",
-          "published_at": "2026-11-28T12:04:14+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbG9aa1pJR3BjQUd3T2NYdldKREhLdm9tcHY0LTdTRzR3UFFWZlExdUdpS1ZvSEVUMkVLMzFxRmt0WmllaGJGSG5sbUNlSlNDTnV0R2duOHh6MXhoRlhWVzB3MkNMcTNlbmJqOEd2OEsxWVNtcWFmVTN5OVlxMmoyV251a0c3eEpsRVJwUl9UcHRyUkQzRnNVQTAyUV9RYTBZenpSZE9zeWFIVi1aRF9PUzhCMWdhTkFwX3psaS1kam84aVJuQjdpRXZqT3R2akZXS3VHeG01MzIwY25UQjM3QlNQbGJPMUZKUmlIUmtnd3JQT0ZVcG1hcnRaU3dEcnc?oc=5",
+          "title": "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report - TradingKey",
+          "published_at": "2026-11-28T16:40:37+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGRfZmFzdVpTVVRNZlIxY21QZGJrMWsySFE2bnV4VjhQRmRLTklDN25JZ2hzWTZ5cEw4VFJLT1E3aEVMX1J5V1d4T0o3V2N4YnNaX2dyd1loUXczXzlITVFqYXplSVZleHFDSkU2ang3aVJkNmlvLVlYR3FXcFBPdGdWMG43VUw2UGFUejlDZkI1elZmY3VIVmwyQjhTVlhnSGp5Yy1SY0JHakc0cWVLNEZpMXJYOXZJcTFkNlZWd2w4ejV1Tl9ZYXJ3U01UNDN4YnhBRTVhU2FhdFloaG83a2pMSTZHUlU?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-3a6d5e2c117c4d",
-      "primary_theme": "CEG",
+      "event_id": "evt-bf5178a75e11f7",
+      "primary_theme": "SMR",
       "related_themes": [],
       "companies": [
-        "CEG"
+        "SMR"
       ],
-      "headline": "Constellation Energy Raises Full-Year Earnings Guidance - Wisevoter",
-      "event_time": "2026-11-27T21:03:49+00:00",
-      "published_time": "2026-11-27T21:03:49+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884625+00:00",
+      "headline": "South Korea's Export-Import Bank to Provide 700 Billion Won for Doosan Enerbility's SMR Plant - 파이낸셜뉴스",
+      "event_time": "2026-11-29T10:56:07+00:00",
+      "published_time": "2026-11-29T10:56:07+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620264+00:00",
       "facts": [
-        "Constellation Energy Raises Full-Year Earnings Guidance - Wisevoter"
+        "South Korea's Export-Import Bank to Provide 700 Billion Won for Doosan Enerbility's SMR Plant - 파이낸셜뉴스"
       ],
-      "why_it_matters": "Constellation Energy yatırım tezinin ana sürücüleri: Nükleer üretim ve kapasite fiyatları; Veri merkezi PPA anlaşmaları; Elektrik talep artışı.",
-      "why_it_matters_en": "Key drivers of the Constellation Energy investment thesis: Nuclear generation and capacity pricing; Data-center PPA agreements; Growth in electricity demand.",
+      "why_it_matters": "NuScale Power yatırım tezinin ana sürücüleri: Ticari proje sözleşmeleri; Regülasyon ve lisans ilerlemesi; Finansman ve müşteri kazanımı.",
+      "why_it_matters_en": "Key drivers of the NuScale Power investment thesis: Commercial project contracts; Regulatory and licensing progress; Financing and customer acquisition.",
       "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
       "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
       "thesis_impact": "THESIS_UNCHANGED",
@@ -165,53 +165,53 @@
         "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
         "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
         "reasons": [
-          "Constellation Energy için son 24 saatte önem filtresini geçen gelişme"
+          "NuScale Power için son 24 saatte önem filtresini geçen gelişme"
         ],
         "reasons_en": [
-          "A development concerning Constellation Energy passed the materiality filter in the last 24 hours"
+          "A development concerning NuScale Power passed the materiality filter in the last 24 hours"
         ],
         "risks": [
-          "Regülasyon ve santral kesintileri",
-          "Emtia ve kapasite fiyatları",
-          "Sözleşme onayları",
+          "Erken aşama ve kârsız yapı",
+          "Proje iptali veya gecikmesi",
+          "Sermaye sulanması",
           "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
         ],
         "risks_en": [
-          "Regulation and plant outages",
-          "Commodity and capacity prices",
-          "Contract approvals",
+          "Early-stage and unprofitable structure",
+          "Project cancellation or delay",
+          "Equity dilution",
           "A headline alone does not fully measure the financial effect"
         ]
       },
-      "risk_badge": "ESTABLISHED",
+      "risk_badge": "SPECULATIVE",
       "confidence": "MEDIUM",
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Wisevoter",
-          "title": "Constellation Energy Raises Full-Year Earnings Guidance - Wisevoter",
-          "published_at": "2026-11-27T21:03:49+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekp4YnV1V0xEemdFVGNlUS1acnNLRWZ6emRQVjNFTEFCcTlHc2tjSTUwYUNicy1hRHJPcWdsbUNxUFNOemdhQXdDcE5aU3lvSXktX2YyRS1icEgybExhVHk0elhQQlVRWElEaUdSbGNrU25Hd0dqaTVtV1RzV3pjZm9haEtaOFFZTXBQTEJlZWFZLXgxU3dR?oc=5",
+          "publisher": "파이낸셜뉴스",
+          "title": "South Korea's Export-Import Bank to Provide 700 Billion Won for Doosan Enerbility's SMR Plant - 파이낸셜뉴스",
+          "published_at": "2026-11-29T10:56:07+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YbUVyYzU1b0s0VDZHYWYzeU9KTEhwMzFMWjNrREVzX2QxZGJiVmcyNV9pcmJiRV90eEFpbG9HM1VKdXNCbjY4RER3MWZBUmpDOTRJR3IzTGs?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-19dffeb0efd1ea",
-      "primary_theme": "MRVL",
+      "event_id": "evt-20ff41388d29e7",
+      "primary_theme": "SMR",
       "related_themes": [],
       "companies": [
-        "MRVL"
+        "SMR"
       ],
-      "headline": "AI Earnings Week Ahead: Marvell, Salesforce, Snowflake - FourWeekMBA",
-      "event_time": "2026-11-27T20:24:46+00:00",
-      "published_time": "2026-11-27T20:24:46+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884645+00:00",
+      "headline": "South Korea's Export-Import Bank Backs Doosan Enerbility's Dedicated SMR Plant With ₩700 Billion - BigGo Finance",
+      "event_time": "2026-11-29T05:55:00+00:00",
+      "published_time": "2026-11-29T05:55:00+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620295+00:00",
       "facts": [
-        "AI Earnings Week Ahead: Marvell, Salesforce, Snowflake - FourWeekMBA"
+        "South Korea's Export-Import Bank Backs Doosan Enerbility's Dedicated SMR Plant With ₩700 Billion - BigGo Finance"
       ],
-      "why_it_matters": "Marvell Technology yatırım tezinin ana sürücüleri: Özel AI silikon siparişleri; Veri merkezi ağ ve optik talebi; Müşteri programlarının ölçeklenmesi.",
-      "why_it_matters_en": "Key drivers of the Marvell Technology investment thesis: Custom AI silicon orders; Data-center networking and optical demand; Scaling of customer programs.",
+      "why_it_matters": "NuScale Power yatırım tezinin ana sürücüleri: Ticari proje sözleşmeleri; Regülasyon ve lisans ilerlemesi; Finansman ve müşteri kazanımı.",
+      "why_it_matters_en": "Key drivers of the NuScale Power investment thesis: Commercial project contracts; Regulatory and licensing progress; Financing and customer acquisition.",
       "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
       "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
       "thesis_impact": "THESIS_UNCHANGED",
@@ -222,50 +222,107 @@
         "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
         "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
         "reasons": [
-          "Marvell Technology için son 24 saatte önem filtresini geçen gelişme"
+          "NuScale Power için son 24 saatte önem filtresini geçen gelişme"
         ],
         "reasons_en": [
-          "A development concerning Marvell Technology passed the materiality filter in the last 24 hours"
+          "A development concerning NuScale Power passed the materiality filter in the last 24 hours"
         ],
         "risks": [
-          "Müşteri yoğunlaşması",
-          "Program gecikmeleri",
-          "Yüksek beklenti ve değerleme",
+          "Erken aşama ve kârsız yapı",
+          "Proje iptali veya gecikmesi",
+          "Sermaye sulanması",
           "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
         ],
         "risks_en": [
-          "Customer concentration",
-          "Program delays",
-          "High expectations and valuation",
+          "Early-stage and unprofitable structure",
+          "Project cancellation or delay",
+          "Equity dilution",
           "A headline alone does not fully measure the financial effect"
         ]
       },
-      "risk_badge": "GROWTH",
+      "risk_badge": "SPECULATIVE",
       "confidence": "MEDIUM",
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "FourWeekMBA",
-          "title": "AI Earnings Week Ahead: Marvell, Salesforce, Snowflake - FourWeekMBA",
-          "published_at": "2026-11-27T20:24:46+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb29aQUI4blhlaDFYVnZBclg2NWVfc0o1RUludTVtVkZ4NXpkRGJlaVV6blhScklQZ0p2Z3huSlplYS0tNnctREVPODRsTmR6MDZhZUtKNTVwaXU3UzFRWk9DLUhUbWM1TjNNdHJ2NUZQQ1czYVBLNWhJbUNTckxCRFlR?oc=5",
+          "publisher": "BigGo Finance",
+          "title": "South Korea's Export-Import Bank Backs Doosan Enerbility's Dedicated SMR Plant With ₩700 Billion - BigGo Finance",
+          "published_at": "2026-11-29T05:55:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pajY2ejBLeFVPM05tSjRkRWJWY0VIUmlWNW5NQTdfQlNxYWh2c193aEZoNTJ3WExtR2ZfemxGNnYtRnIzNzdUY29yR3dqaTY3TVdCWkZ5Z1hjaXpab1RJbVBfTndJN3p2eGtLRnlFME9jMkhjQWc?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-1c4880a2150846",
+      "event_id": "evt-2b8fd0d101075c",
+      "primary_theme": "SMR",
+      "related_themes": [],
+      "companies": [
+        "SMR"
+      ],
+      "headline": "Korea Eximbank to Provide KRW 700 Billion for Doosan Enerbility's New SMR Production Facility - 아시아경제",
+      "event_time": "2026-11-29T04:39:50+00:00",
+      "published_time": "2026-11-29T04:39:50+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620327+00:00",
+      "facts": [
+        "Korea Eximbank to Provide KRW 700 Billion for Doosan Enerbility's New SMR Production Facility - 아시아경제"
+      ],
+      "why_it_matters": "NuScale Power yatırım tezinin ana sürücüleri: Ticari proje sözleşmeleri; Regülasyon ve lisans ilerlemesi; Finansman ve müşteri kazanımı.",
+      "why_it_matters_en": "Key drivers of the NuScale Power investment thesis: Commercial project contracts; Regulatory and licensing progress; Financing and customer acquisition.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "NuScale Power için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning NuScale Power passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Erken aşama ve kârsız yapı",
+          "Proje iptali veya gecikmesi",
+          "Sermaye sulanması",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Early-stage and unprofitable structure",
+          "Project cancellation or delay",
+          "Equity dilution",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "SPECULATIVE",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "아시아경제",
+          "title": "Korea Eximbank to Provide KRW 700 Billion for Doosan Enerbility's New SMR Production Facility - 아시아경제",
+          "published_at": "2026-11-29T04:39:50+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aNlp5aVNiZDVRc29HLW80TXhSU2VzNlM0SmFpMXJFN1pObG1NdVRRS2p6WlRFR0lreHd6WkR6TEVtdzlXSkw5eWpBNGZvdURzNmNveHlLSVpER1Q3OUlmMy10ODFmYUY0S1owLVBqNjVlYkRIdlFKMkJR?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-22390e3514993c",
       "primary_theme": "AMZN",
       "related_themes": [],
       "companies": [
         "AMZN"
       ],
-      "headline": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill? - Yahoo Finance",
-      "event_time": "2026-11-27T19:18:59+00:00",
-      "published_time": "2026-11-27T19:18:59+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884670+00:00",
+      "headline": "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal",
+      "event_time": "2026-11-29T11:00:00+00:00",
+      "published_time": "2026-11-29T11:00:00+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620354+00:00",
       "facts": [
-        "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill? - Yahoo Finance"
+        "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal"
       ],
       "why_it_matters": "Amazon yatırım tezinin ana sürücüleri: AWS büyümesi; AI altyapı kapasitesi; Perakende operasyon marjı.",
       "why_it_matters_en": "Key drivers of the Amazon investment thesis: AWS growth; AI infrastructure capacity; Retail operating margin.",
@@ -302,711 +359,27 @@
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Yahoo Finance",
-          "title": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill? - Yahoo Finance",
-          "published_at": "2026-11-27T19:18:59+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0x0d2FpdVFabkFNQzlWSmJvNkFrYUluaDE3YnZSYnptSEM4RkZRMkRmc2xHaFpXZGJSUk1MRTVVa2ZrSndWVnc4UmItU0xHNkZpSUNYRzFRM092VWhkejl4UThmXzRKTmc1b2gwSF81TjE3ZjFXZnFrMmpmazN0dHlFenBFTkZ0OTNpeVBGRDRXUWlM?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "title": "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal",
+          "published_at": "2026-11-29T11:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU05SVEpiemYzaGVKLVNLX09aSWJ3dG0wdW5Id0ZCeUlKOWJVZk9KU2pGYjBnX2tDU3FSQV9BeEpYdW1LeENCa0FxY2Fab08wbklmRXlsU1A0LWNicnVEMTl3WXR5OE1DTXdFZWhQUlZ6ODExWTduSFloVEpOYWtCVlBGSUx6WmxjbE1CVUJXTmVKNjhwVm1zSTNxN0hMSkpEMk9rRWUtT3FvV05xeWxEclItWXEwNTJGX0VRS1RiRXMxTG53ckdnNDV1a2ROR1FGTkhoNDJkaW1YWS1qTGlOc0RKOVpOQlU?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-a5184d659b567c",
-      "primary_theme": "GOOGL",
-      "related_themes": [],
-      "companies": [
-        "GOOGL"
-      ],
-      "headline": "Broadcom Loses $191 Billion After Report Of Google TPU Order Cuts - Dataconomy",
-      "event_time": "2026-11-27T16:27:52+00:00",
-      "published_time": "2026-11-27T16:27:52+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884694+00:00",
-      "facts": [
-        "Broadcom Loses $191 Billion After Report Of Google TPU Order Cuts - Dataconomy"
-      ],
-      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
-      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
-      "investment_meaning": "Araştırma görünümü zayıfladı; etkinin geçici mi yapısal mı olduğu resmî kaynaklarla kontrol edilmelidir.",
-      "investment_meaning_en": "The research view weakened; official sources should determine whether the effect is temporary or structural.",
-      "thesis_impact": "THESIS_WEAKENED",
-      "research_view": {
-        "rating": "NEGATIVE",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Araştırma görünümü zayıfladı; etkinin geçici mi yapısal mı olduğu resmî kaynaklarla kontrol edilmelidir.",
-        "summary_en": "The research view weakened; official sources should determine whether the effect is temporary or structural.",
-        "reasons": [
-          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Yüksek sermaye harcaması",
-          "Antitröst ve regülasyon",
-          "AI rekabeti",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "High capital expenditure",
-          "Antitrust and regulation",
-          "AI competition",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Dataconomy",
-          "title": "Broadcom Loses $191 Billion After Report Of Google TPU Order Cuts - Dataconomy",
-          "published_at": "2026-11-27T16:27:52+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjFkQjFZNHpEQngyTnUyQk1lOTVZNnRDdVV0U0ZzTlhCX0tXNWZrclhuOTFjY0xIdlhISVVaa2x0a3FVdXgtU2p4YkI0cjB3YXJkTk41WDA2UFpSaXRXT0k0V01UZnVlM3dRRFJYMXVKbXZlWDBkamFkakVkcW5ucnhaaDcxV0VvZGVLXzhYd3d2QQ?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-d453e53ceb5474",
-      "primary_theme": "NVDA",
-      "related_themes": [],
-      "companies": [
-        "NVDA"
-      ],
-      "headline": "Nvidia Expects Physical AI Revenue To Top $25 Billion In Fiscal 2027 - Dataconomy",
-      "event_time": "2026-11-27T16:27:15+00:00",
-      "published_time": "2026-11-27T16:27:15+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884716+00:00",
-      "facts": [
-        "Nvidia Expects Physical AI Revenue To Top $25 Billion In Fiscal 2027 - Dataconomy"
-      ],
-      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
-      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Değerleme ve beklenti riski",
-          "İhracat kısıtları",
-          "Tedarik ve müşteri yoğunlaşması",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Valuation and expectations risk",
-          "Export restrictions",
-          "Supply and customer concentration",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Dataconomy",
-          "title": "Nvidia Expects Physical AI Revenue To Top $25 Billion In Fiscal 2027 - Dataconomy",
-          "published_at": "2026-11-27T16:27:15+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUR6NURlUWd5S01YbXFwSzFvRVNOS1gzOExEUkwzSmFCS1VOdkM0cklhUHR5dFcwelN2Mkw4Uk55U1VEcXhrcmhmR1NmWmh1WnRPQlh2S3R0U3FvOXdkN0RVN1VjRU9BM0xpZjNiU25iQjFwZU1pbTNldmNfVjBScDdvM0JKRzFMdWZtYkdfN3lhc0o1?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-c6bc22fcd0a536",
-      "primary_theme": "GOOGL",
-      "related_themes": [],
-      "companies": [
-        "GOOGL"
-      ],
-      "headline": "Google’s $15 Billion Investment in Malaysia: What’s Behind the Expansion? - Cloud Wars",
-      "event_time": "2026-11-27T16:00:00+00:00",
-      "published_time": "2026-11-27T16:00:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884739+00:00",
-      "facts": [
-        "Google’s $15 Billion Investment in Malaysia: What’s Behind the Expansion? - Cloud Wars"
-      ],
-      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
-      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Yüksek sermaye harcaması",
-          "Antitröst ve regülasyon",
-          "AI rekabeti",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "High capital expenditure",
-          "Antitrust and regulation",
-          "AI competition",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Cloud Wars",
-          "title": "Google’s $15 Billion Investment in Malaysia: What’s Behind the Expansion? - Cloud Wars",
-          "published_at": "2026-11-27T16:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbEgxaURLeG1JLWxfZmJiak9PT2FEblQ2Si1qMm9aMDNGbG55YnFsQVRZWE5PSENCVkxKc2V4Y1NJbkEwMFE2UG4zWXVpaTRVbHFCY3VqWU1iQm1ONkpzclpSU3ItWUlaRDI0Nm5wSUUwTjlfdHV1bXcxMFZaOXhyQkFGVDBlcnVLUFV6UjJMOXdhZXFBYnN0TEl3?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-8bcaa7f7278069",
-      "primary_theme": "TSLA",
-      "related_themes": [],
-      "companies": [
-        "TSLA"
-      ],
-      "headline": "Verdant Solar Grows Quarterly Revenue 14% to RM22.9 Million as Profit Before Tax Rises 28% - FinancialContent",
-      "event_time": "2026-11-27T15:00:00+00:00",
-      "published_time": "2026-11-27T15:00:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884784+00:00",
-      "facts": [
-        "Verdant Solar Grows Quarterly Revenue 14% to RM22.9 Million as Profit Before Tax Rises 28% - FinancialContent"
-      ],
-      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
-      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Tesla için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Tesla passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Marj baskısı",
-          "Talep ve rekabet",
-          "Regülasyon ve uygulama riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Margin pressure",
-          "Demand and competition",
-          "Regulatory and execution risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "FinancialContent",
-          "title": "Verdant Solar Grows Quarterly Revenue 14% to RM22.9 Million as Profit Before Tax Rises 28% - FinancialContent",
-          "published_at": "2026-11-27T15:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdWxsVERMdE4xT19lbG5oYWFnYjZiTFZPSk54RnhuZUQ4Q2I3VDNRNGtMbXpSNnJMUV9lY0ZOSndNdWtJUkZrRFNsNzRBX2V5aXNJVkdNcnFHMk4zWEVrdUVQZjU2NGFIT0oxY2wtUDNlTFNRMEZvaUJKSUNTbGJsYktBVWhxN0Zmc3ZucHBoblRrdTc4RGVHVmMtOWQ3T000SEM4X2FYMjhjYmkxc3p0dGpidnduUE1HTWtFamM2WlgtbGtVTHNtLXJvV3dUSlRPUXRPSnNONFRnT2xnclRRb3ZqZ0xMbUlHOF85cEhENzU4UQ?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-961838e431bdc5",
-      "primary_theme": "NVDA",
-      "related_themes": [],
-      "companies": [
-        "NVDA"
-      ],
-      "headline": "X post makes unverified Nvidia revenue claim over US chip export enforcement - Digg",
-      "event_time": "2026-11-28T04:11:39+00:00",
-      "published_time": "2026-11-28T04:11:39+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884806+00:00",
-      "facts": [
-        "X post makes unverified Nvidia revenue claim over US chip export enforcement - Digg"
-      ],
-      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
-      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Değerleme ve beklenti riski",
-          "İhracat kısıtları",
-          "Tedarik ve müşteri yoğunlaşması",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Valuation and expectations risk",
-          "Export restrictions",
-          "Supply and customer concentration",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Digg",
-          "title": "X post makes unverified Nvidia revenue claim over US chip export enforcement - Digg",
-          "published_at": "2026-11-28T04:11:39+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2SGE2OVI2WGtpVm5pNHl2bHdBM1dESGZ1alF5bFQwNUNiZVV3Slg4QjJJYlgwdzlnRmtxNEFhOXVJcnotY2lmb2c1LUdVOGs0R1E?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-19c9c24b7feb68",
-      "primary_theme": "PLTR",
-      "related_themes": [],
-      "companies": [
-        "PLTR"
-      ],
-      "headline": "Palantir Stock (PLTR) Jumps Nearly 5% After Poland Signs $300 Million Maven AI Defense Contract - TipRanks",
-      "event_time": "2026-11-27T18:14:49+00:00",
-      "published_time": "2026-11-27T18:14:49+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884828+00:00",
-      "facts": [
-        "Palantir Stock (PLTR) Jumps Nearly 5% After Poland Signs $300 Million Maven AI Defense Contract - TipRanks"
-      ],
-      "why_it_matters": "Palantir yatırım tezinin ana sürücüleri: AIP ticari müşteri büyümesi; Kamu sözleşmeleri; Marj ve serbest nakit akışı.",
-      "why_it_matters_en": "Key drivers of the Palantir investment thesis: AIP commercial-customer growth; Government contracts; Margins and free cash flow.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Palantir için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Palantir passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Yüksek değerleme",
-          "Sözleşme zamanlaması",
-          "Hisse bazlı ödeme",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "High valuation",
-          "Contract timing",
-          "Stock-based compensation",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "TipRanks",
-          "title": "Palantir Stock (PLTR) Jumps Nearly 5% After Poland Signs $300 Million Maven AI Defense Contract - TipRanks",
-          "published_at": "2026-11-27T18:14:49+00:00",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGg4Ri1Jc3pveF9JQUlVNURYMjM4TThTWkJ3TDZydWtWU2p4b1lza1JBVFVFUW5UZjdoMmhwd3NHd2FBNlNCc05uaHFULWJkbkJySUtkbkJVRnUyU3R5eFRwZFc2UkNHV1ZqSEhNYW5RVEJBRFBLck1zbjdsSC0wQ3hCQXFOZnQwa0JrdmlBa05WbmdLZ1R2dVFxSFNjY2JQZDhKZ0hIaFRCX3ROeUtIRkRhS2RYZVNGeVBPR2FB?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-4302739ace8e38",
-      "primary_theme": "PLTR",
-      "related_themes": [],
-      "companies": [
-        "PLTR"
-      ],
-      "headline": "Poland signs major $300 million contract with Palantir over five years: What to know - The News International",
-      "event_time": "2026-11-27T14:34:00+00:00",
-      "published_time": "2026-11-27T14:34:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884849+00:00",
-      "facts": [
-        "Poland signs major $300 million contract with Palantir over five years: What to know - The News International"
-      ],
-      "why_it_matters": "Palantir yatırım tezinin ana sürücüleri: AIP ticari müşteri büyümesi; Kamu sözleşmeleri; Marj ve serbest nakit akışı.",
-      "why_it_matters_en": "Key drivers of the Palantir investment thesis: AIP commercial-customer growth; Government contracts; Margins and free cash flow.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Palantir için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Palantir passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Yüksek değerleme",
-          "Sözleşme zamanlaması",
-          "Hisse bazlı ödeme",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "High valuation",
-          "Contract timing",
-          "Stock-based compensation",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "The News International",
-          "title": "Poland signs major $300 million contract with Palantir over five years: What to know - The News International",
-          "published_at": "2026-11-27T14:34:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFdJNjZDbGd6aGtva2trQUFNcHc1MHRocHpCTW5DTlp3WUYwdkIyVnRsYjBOcTdjUEw3aXdDbkJKLWk4Sl9ZSF9qcEkwcW9BRm4yM3BHME45Mk9lc2lISXQ5UlhFM2J0QmllWWVMei16dURZZGtyWnZ3N01MeEJHb3ItN3VVanNjdU9uN2NJNG16dXBKWnhlWWJiT2FFSF9GS2MyQVZ5aXl6dk1relJsU0h6WnI1NTV6TEhXSHYzbldZUdIBvgFBVV95cUxOdWJSS1pRZnVGVlFOcXdMbWJVRzBBRldnOFVkdDB0WGF0Qkx4bmlCeEdDYlhpb1ZBQXpNeUFtUzFEZXRHRnVTY0g0dTdkNXZ6T3RQcVBPc01SR05qVERtNE1HMkRFWTRKTlZ2MmpXZjNqenhoU3ItTmxlbFFTY09ERXVnZzJDdW10blhFYllRbUtKNERJNWhiRzdseG9wTlFhNWZETjhrNnp1cXpZNVBkUkpNLU9OOEdhRnRIcHRn?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-23fc3496058305",
-      "primary_theme": "MRVL",
-      "related_themes": [],
-      "companies": [
-        "MRVL"
-      ],
-      "headline": "Marvell, Broadcom and Micron report in December, shares down up to 42% since guidance - Techi",
-      "event_time": "2026-11-28T12:46:27+00:00",
-      "published_time": "2026-11-28T12:46:27+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884875+00:00",
-      "facts": [
-        "Marvell, Broadcom and Micron report in December, shares down up to 42% since guidance - Techi"
-      ],
-      "why_it_matters": "Marvell Technology yatırım tezinin ana sürücüleri: Özel AI silikon siparişleri; Veri merkezi ağ ve optik talebi; Müşteri programlarının ölçeklenmesi.",
-      "why_it_matters_en": "Key drivers of the Marvell Technology investment thesis: Custom AI silicon orders; Data-center networking and optical demand; Scaling of customer programs.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Marvell Technology için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Marvell Technology passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Müşteri yoğunlaşması",
-          "Program gecikmeleri",
-          "Yüksek beklenti ve değerleme",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Customer concentration",
-          "Program delays",
-          "High expectations and valuation",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Techi",
-          "title": "Marvell, Broadcom and Micron report in December, shares down up to 42% since guidance - Techi",
-          "published_at": "2026-11-28T12:46:27+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZk53bkl1aW11cEdkQ21lUGJHX2ZvYlFmb0JZVDBuQ2hpUWltQ3NRY0kwaU1UUU1nMWJiN29FdlgyNlNmU0duUlBEaHEwYUpXT2J6YXRrRFh3dmNRZTJVVEhfNG9seVAzaGE1dE9GTl93MlM0di1IdkV3ekp3UGRTVmx0VFRRLU1LZjc0dFN5V2E0V3BoMjRWbHF2eXZxYUFfcFE?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-7866cd81ceb3e0",
-      "primary_theme": "GOOGL",
-      "related_themes": [],
-      "companies": [
-        "GOOGL"
-      ],
-      "headline": "Google Seeks More SpaceX Computing Capacity Beyond $920 Million Monthly Deal - ascendants.in",
-      "event_time": "2026-11-28T12:27:21+00:00",
-      "published_time": "2026-11-28T12:27:21+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884896+00:00",
-      "facts": [
-        "Google Seeks More SpaceX Computing Capacity Beyond $920 Million Monthly Deal - ascendants.in"
-      ],
-      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
-      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Yüksek sermaye harcaması",
-          "Antitröst ve regülasyon",
-          "AI rekabeti",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "High capital expenditure",
-          "Antitrust and regulation",
-          "AI competition",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "ascendants.in",
-          "title": "Google Seeks More SpaceX Computing Capacity Beyond $920 Million Monthly Deal - ascendants.in",
-          "published_at": "2026-11-28T12:27:21+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFY3NExuVDE0eERHdGdZeEI4QVNsYTZMa3JYa2FGVklmTEFHZURYdzVzMUFEeGxPVEVHZXRaM1RKWHZ1Y2V5WHphMU9oTlM5NUJEYkdUZlhfRTc1cjFLTUNSZXBKbHA0cHQ5Wm1lQzJRU3Q1YlIyTVlMUWYyN21nZnVYOWpBd2ZVeEFiNkl6bEpCeGJ2T0RoUmk2OWVRNUpKcmdkRUxOLXpvTkZXMURQTXBwbWczUzlUU0R1U1k4OG5pRzUwUWVWaTlnUzZ2eXBPSm9z?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-629eb7c88a2c52",
-      "primary_theme": "AMD",
-      "related_themes": [],
-      "companies": [
-        "AMD"
-      ],
-      "headline": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock? - The Globe and Mail",
-      "event_time": "2026-11-28T04:45:23+00:00",
-      "published_time": "2026-11-28T04:45:23+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884917+00:00",
-      "facts": [
-        "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock? - The Globe and Mail"
-      ],
-      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
-      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "AMD için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning AMD passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Nvidia rekabeti",
-          "Brüt marj baskısı",
-          "Ürün geçiş riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Competition from Nvidia",
-          "Gross-margin pressure",
-          "Product-transition risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "The Globe and Mail",
-          "title": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock? - The Globe and Mail",
-          "published_at": "2026-11-28T04:45:23+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0pia1E2Y2lqdEktd0czbFZuWVVKLUpfMXFtVzAtQ0ItWDVFM2xoUFRrY0dlN19tWDlTSHVrbVhXWmRyazIxeHpRMFlETlRMWk1SWTQ5SFJxeUpadU5DMmJIbC1GRldqRUl0Vk1qSXJob1dESUpXOUVPN0J6ZnNaRnRNb1RhQURuNU5ObFdGU2t4TEs1S0FDR1RKOHFoTUNxV3Y4bGU5R0Y3ZWIwMHlEemhKd2liWDZ6SGh2UEtrQ2FhTU41UndXVkVhNGhMRGFFQ3NqLTctYVM0Qll5MEE?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-a62fb55d9abd2c",
-      "primary_theme": "NVDA",
-      "related_themes": [],
-      "companies": [
-        "NVDA"
-      ],
-      "headline": "Nvidia's $130 Billion Target Hinges on Data Center Execution as Governance Questions Linger - ad-hoc-news.de",
-      "event_time": "2026-11-28T04:42:51+00:00",
-      "published_time": "2026-11-28T04:42:51+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884938+00:00",
-      "facts": [
-        "Nvidia's $130 Billion Target Hinges on Data Center Execution as Governance Questions Linger - ad-hoc-news.de"
-      ],
-      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
-      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
-      "investment_meaning": "Araştırma görünümü zayıfladı; etkinin geçici mi yapısal mı olduğu resmî kaynaklarla kontrol edilmelidir.",
-      "investment_meaning_en": "The research view weakened; official sources should determine whether the effect is temporary or structural.",
-      "thesis_impact": "THESIS_WEAKENED",
-      "research_view": {
-        "rating": "NEGATIVE",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Araştırma görünümü zayıfladı; etkinin geçici mi yapısal mı olduğu resmî kaynaklarla kontrol edilmelidir.",
-        "summary_en": "The research view weakened; official sources should determine whether the effect is temporary or structural.",
-        "reasons": [
-          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Değerleme ve beklenti riski",
-          "İhracat kısıtları",
-          "Tedarik ve müşteri yoğunlaşması",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Valuation and expectations risk",
-          "Export restrictions",
-          "Supply and customer concentration",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "ad-hoc-news.de",
-          "title": "Nvidia's $130 Billion Target Hinges on Data Center Execution as Governance Questions Linger - ad-hoc-news.de",
-          "published_at": "2026-11-28T04:42:51+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeHppOG5sSllwbV9vMVF2Snc1WDN0VHlNV1ZEYUhhbW5YR2Q1R3hHSEFQRURTRGtmaEw1dTdFTHMxMnJhdU85RjZsa2FYajBpMUJtQjVsdjc0WlVETGFWU0IzdVkxOWlyM3ktNWFNdDVPaVN1Vzg2VFRFdV9tM2x2c2hoQXlpSFg4c0Ytd0NZQUhfaTU4dE92MjRRc1lpeGt0YWMtMlpQZ2dBLW84MGZNMF9aOHlRSlpscFA3UjZzbDRFb01jbEdmeU91RF9MRXFadXJXdnhvRUVaNmhyMXNsbF95YWhLSUY3Z3hobWpBUzh4aDJ0?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-dd8233f1d392f4",
-      "primary_theme": "AMD",
-      "related_themes": [],
-      "companies": [
-        "AMD"
-      ],
-      "headline": "AMD Earnings Date: When Does AMD Report Earnings? Time, Results History and Stock Reaction - MEXC",
-      "event_time": "2026-11-28T03:03:51+00:00",
-      "published_time": "2026-11-28T03:03:51+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884958+00:00",
-      "facts": [
-        "AMD Earnings Date: When Does AMD Report Earnings? Time, Results History and Stock Reaction - MEXC"
-      ],
-      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
-      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "AMD için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning AMD passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Nvidia rekabeti",
-          "Brüt marj baskısı",
-          "Ürün geçiş riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Competition from Nvidia",
-          "Gross-margin pressure",
-          "Product-transition risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "MEXC",
-          "title": "AMD Earnings Date: When Does AMD Report Earnings? Time, Results History and Stock Reaction - MEXC",
-          "published_at": "2026-11-28T03:03:51+00:00",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbHNTeEZZNWM5ak1hcFphMU55U2xQNU9ONllfdktqajBvY1RBNW02aE5VYU9kZEhtc294NFEyZk5QVWJrZHdTN1JLWmYwS3htQnJNSWhMYzJ1Rk1XeVVKUkJ1YnFxWjRUVElPNVNOeThNWHMwdGRiS09ucmE4UQ?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-7454b2e14eb8d3",
+      "event_id": "evt-4d3c02c7270f44",
       "primary_theme": "EQIX",
       "related_themes": [],
       "companies": [
         "EQIX"
       ],
-      "headline": "Equinix (EQIX) Lifts Guidance Again, Is AI Demand Already Priced In? - Simply Wall St",
-      "event_time": "2026-11-28T00:14:45+00:00",
-      "published_time": "2026-11-28T00:14:45+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884977+00:00",
+      "headline": "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal",
+      "event_time": "2026-11-29T11:00:00+00:00",
+      "published_time": "2026-11-29T11:00:00+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620378+00:00",
       "facts": [
-        "Equinix (EQIX) Lifts Guidance Again, Is AI Demand Already Priced In? - Simply Wall St"
+        "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal"
       ],
       "why_it_matters": "Equinix yatırım tezinin ana sürücüleri: Kapasite ve doluluk; Fiyatlama ve bağlantı gelirleri; Enerji erişimi.",
       "why_it_matters_en": "Key drivers of the Equinix investment thesis: Capacity and occupancy; Pricing and interconnection revenue; Access to power.",
@@ -1043,426 +416,27 @@
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Simply Wall St",
-          "title": "Equinix (EQIX) Lifts Guidance Again, Is AI Demand Already Priced In? - Simply Wall St",
-          "published_at": "2026-11-28T00:14:45+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObE9ZRnYxQlJLb0tNMXRNek1udVRvVE9GOURRTlFUVGppQWJOQWpJZlBSbmNlNjRWRkdsb09PQ2xKdVhNM2RBQWs2RHJORFJnX285SmpiQkxrY3oyU21wUDdpNzF2Y0gwZ1hESk4wMHlHdDJFTFhoVURWRENCUGhoQW9BdWV6RUNzWDByVm1OaHNIblJGTmF4dWhKaFRvUFZvN1hIZXRuaVRBaV96QUJIZHJUdVlQVHQzQTVCRm9uaHZFUmlrU3h3TNIBzgFBVV95cUxQVWZUd1d3a0o3ck1wWU9GbWs1Q2VNOTBfY2dpRkYwZjl3SXlnaHJqSG5RdUt2N1IwMV9mRE1jcU10RVdKMmxUUVB6U3U2NEFHN3NmLUZvSE54TjFicGN0RXlSeDBGMVc1QkVhZ3ZLSkZ1MXdrZHBRalpOMzNoellyNXprVHZUZlMwc29nZ1VpcGVQaFJVRURrNnNZWk5XWml4azlESm91cjVIYUp1a2JvRnlnNTRvVXZ1d0l6SkZpTlVRNjEyamdJUnpCTmRBdw?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "title": "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal",
+          "published_at": "2026-11-29T11:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU05SVEpiemYzaGVKLVNLX09aSWJ3dG0wdW5Id0ZCeUlKOWJVZk9KU2pGYjBnX2tDU3FSQV9BeEpYdW1LeENCa0FxY2Fab08wbklmRXlsU1A0LWNicnVEMTl3WXR5OE1DTXdFZWhQUlZ6ODExWTduSFloVEpOYWtCVlBGSUx6WmxjbE1CVUJXTmVKNjhwVm1zSTNxN0hMSkpEMk9rRWUtT3FvV05xeWxEclItWXEwNTJGX0VRS1RiRXMxTG53ckdnNDV1a2ROR1FGTkhoNDJkaW1YWS1qTGlOc0RKOVpOQlU?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-8e7817cb80ec9b",
-      "primary_theme": "AMZN",
-      "related_themes": [],
-      "companies": [
-        "AMZN"
-      ],
-      "headline": "FCC Clears Elon Musk's SpaceX to Launch 1 Million Satellites for Space-Based Data Centers - Breitbart News",
-      "event_time": "2026-11-27T23:59:08+00:00",
-      "published_time": "2026-11-27T23:59:08+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.884997+00:00",
-      "facts": [
-        "FCC Clears Elon Musk's SpaceX to Launch 1 Million Satellites for Space-Based Data Centers - Breitbart News"
-      ],
-      "why_it_matters": "Amazon yatırım tezinin ana sürücüleri: AWS büyümesi; AI altyapı kapasitesi; Perakende operasyon marjı.",
-      "why_it_matters_en": "Key drivers of the Amazon investment thesis: AWS growth; AI infrastructure capacity; Retail operating margin.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Amazon için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Amazon passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Sermaye harcaması yoğunluğu",
-          "Bulut rekabeti",
-          "Tüketici talebi",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Capital-expenditure intensity",
-          "Cloud competition",
-          "Consumer demand",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Breitbart News",
-          "title": "FCC Clears Elon Musk's SpaceX to Launch 1 Million Satellites for Space-Based Data Centers - Breitbart News",
-          "published_at": "2026-11-27T23:59:08+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUmxscUFRUVBfN29qZEpCOFZWTjZNek5BcEZGZEFTSVhqb3VVc2FCUFBINWZpVktZWFJBa2dmYlRjOTFFZHE5Tkowb2JnbnY4VHl6YXE3bUxaOGNHWnZBb1Q1UTZFM2ZHLTVVdHREU1VFRHZ6VEFjLWxCTG5TZkhkOHIzaVAtek05aVRmdTA1aDFhamhTLWVQd09kOTZ6bk5JWkJLV21FRkJOSVVEMVhXVVk0ZHB1VWVQVzVrR0IwbWt1SWtOc09wLWxQWVRQeHN4V0Iw?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-b9b367dc3dd30c",
-      "primary_theme": "VST",
-      "related_themes": [],
-      "companies": [
-        "VST"
-      ],
-      "headline": "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It - TIKR.com",
-      "event_time": "2026-11-27T23:49:39+00:00",
-      "published_time": "2026-11-27T23:49:39+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885023+00:00",
-      "facts": [
-        "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It - TIKR.com"
-      ],
-      "why_it_matters": "Vistra yatırım tezinin ana sürücüleri: Elektrik fiyatları ve üretim portföyü; Veri merkezi talebi; Sermaye tahsisi.",
-      "why_it_matters_en": "Key drivers of the Vistra investment thesis: Power prices and generation portfolio; Data-center demand; Capital allocation.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Vistra için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Vistra passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Emtia fiyat oynaklığı",
-          "Regülasyon",
-          "Santral operasyon riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Commodity-price volatility",
-          "Regulation",
-          "Plant-operating risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "TIKR.com",
-          "title": "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It - TIKR.com",
-          "published_at": "2026-11-27T23:49:39+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVElGd0dVS2QtZjNsUFhISWdHZkVWZXlJRU1mdEh6Z1gtUTVwRmJmVnFoVGo1Y1ppU3N1cmVNQl9GVXdGV2JRVmEyNUFYaGQ4cEYxZ3ZJakdJbUR5bXdnbGRYUzFsUFJWclkya25Ub1g3eVhqOXpmRHlrYk1BdUhLd1FDSXh6NkJ5VldsdDdBY2FQbTZrMXZuLVY1XzUyLVFMWUNLN1VNTXB0V1BnQ3BmYjE0bUxEazNVV3BpT2Zlb1FqYlF5a3lCbUEwcHB1azFfMlluZ1NQNjg?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-fe5614218cd077",
-      "primary_theme": "TSLA",
-      "related_themes": [],
-      "companies": [
-        "TSLA"
-      ],
-      "headline": "LG to Supply Tesla With US$4.3 Billion of Batteries - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-      "event_time": "2026-11-27T21:31:15+00:00",
-      "published_time": "2026-11-27T21:31:15+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885049+00:00",
-      "facts": [
-        "LG to Supply Tesla With US$4.3 Billion of Batteries - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com"
-      ],
-      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
-      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Tesla için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Tesla passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Marj baskısı",
-          "Talep ve rekabet",
-          "Regülasyon ve uygulama riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Margin pressure",
-          "Demand and competition",
-          "Regulatory and execution risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "EnergyNow.com",
-          "title": "LG to Supply Tesla With US$4.3 Billion of Batteries - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-          "published_at": "2026-11-27T21:31:15+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1BjNER0TEE5c2kzcGZHUXc5VzNYaVNMX1hmVTJScGdHWnN3Z0p5a3QxckhjVkJLQWZSXzZQc2UyYlZ2dnFLX2tsSE5jTlp0NkhuR0pzYlRjcmhVTjVKdTJvNlNjNHp0OEVheHBidUhBaDlWb2VHd0I5VmcyZmxMaFV5cFR1U0gy?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-cbe6f2e4add202",
-      "primary_theme": "CEG",
-      "related_themes": [],
-      "companies": [
-        "CEG"
-      ],
-      "headline": "Constellation Energy raises 2026 earnings guida... - Pluang",
-      "event_time": "2026-11-27T20:32:59+00:00",
-      "published_time": "2026-11-27T20:32:59+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885067+00:00",
-      "facts": [
-        "Constellation Energy raises 2026 earnings guida... - Pluang"
-      ],
-      "why_it_matters": "Constellation Energy yatırım tezinin ana sürücüleri: Nükleer üretim ve kapasite fiyatları; Veri merkezi PPA anlaşmaları; Elektrik talep artışı.",
-      "why_it_matters_en": "Key drivers of the Constellation Energy investment thesis: Nuclear generation and capacity pricing; Data-center PPA agreements; Growth in electricity demand.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Constellation Energy için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Constellation Energy passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Regülasyon ve santral kesintileri",
-          "Emtia ve kapasite fiyatları",
-          "Sözleşme onayları",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Regulation and plant outages",
-          "Commodity and capacity prices",
-          "Contract approvals",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Pluang",
-          "title": "Constellation Energy raises 2026 earnings guida... - Pluang",
-          "published_at": "2026-11-27T20:32:59+00:00",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlNtcW9ndHFLbjdqRVI4T2pnMER1Y3duVFZQY3BlX3ZTNlBSa2xTNnV1LUQ1Zk5JdVdOTjMwSm1paEljSDhISXBXZG95TVJ4bndkWU5aTFRNTXEtYVhlbUp4QkRTS1hwemROWllxQ29uNjhBRXN5aXNvM2MwTUk3UTdITUdJZnVBZG43YktUakxtYXF4eEp5ZG5ybHlidw?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-3bdbc33426efe6",
-      "primary_theme": "LUNR",
-      "related_themes": [],
-      "companies": [
-        "LUNR"
-      ],
-      "headline": "Intuitive Machines (LUNR) Stock Looks Fully Priced After Fresh NASA Contract News - Yahoo! Finance Canada",
-      "event_time": "2026-11-27T19:14:00+00:00",
-      "published_time": "2026-11-27T19:14:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885088+00:00",
-      "facts": [
-        "Intuitive Machines (LUNR) Stock Looks Fully Priced After Fresh NASA Contract News - Yahoo! Finance Canada"
-      ],
-      "why_it_matters": "Intuitive Machines yatırım tezinin ana sürücüleri: NASA ve ticari sözleşmeler; Görev başarısı ve fırlatma takvimi; Nakit tüketimi ve yeni finansman.",
-      "why_it_matters_en": "Key drivers of the Intuitive Machines investment thesis: NASA and commercial contracts; Mission success and launch schedule; Cash consumption and new financing.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Intuitive Machines için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Intuitive Machines passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Görev gecikmesi veya başarısızlığı",
-          "Yüksek volatilite",
-          "Sermaye sulanması",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Mission delay or failure",
-          "High volatility",
-          "Equity dilution",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "SPECULATIVE",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "Yahoo! Finance Canada",
-          "title": "Intuitive Machines (LUNR) Stock Looks Fully Priced After Fresh NASA Contract News - Yahoo! Finance Canada",
-          "published_at": "2026-11-27T19:14:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjh5cWpCbTRxMGFENUF3YUtFR1ZDbGhNTmJ0eXROT1JwQkQzSzNTQ1RTZ2ZPeFhwR3I5WWZVYnYyTW9mcWR1eXVHaXIxR0FtQndVTklDOW41Y2NFa3JGY2VWN0hiQVdOSmVLSXdYZzdrbDNRdDFncTFJTFZpOXFsWWdPbTZtOTlKSFVPZQ?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-d6b3f39499451c",
-      "primary_theme": "TSLA",
-      "related_themes": [],
-      "companies": [
-        "TSLA"
-      ],
-      "headline": "Lithium-Ion Battery Market to Reach $368 Billion by 2031 - EVXL.co",
-      "event_time": "2026-11-27T17:53:00+00:00",
-      "published_time": "2026-11-27T17:53:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885115+00:00",
-      "facts": [
-        "Lithium-Ion Battery Market to Reach $368 Billion by 2031 - EVXL.co"
-      ],
-      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
-      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Tesla için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Tesla passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Marj baskısı",
-          "Talep ve rekabet",
-          "Regülasyon ve uygulama riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Margin pressure",
-          "Demand and competition",
-          "Regulatory and execution risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "EVXL.co",
-          "title": "Lithium-Ion Battery Market to Reach $368 Billion by 2031 - EVXL.co",
-          "published_at": "2026-11-27T17:53:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMMUhtQ1pDNVVNeXFXLUpUWTdSZXhkWVRHa0VFOGRxMzlvSUV3azJ0TExSUjdNUzBUVEhNWEx3cVVoNmZWaG5IMG4waEZOenVfRGpEemRfT2YzSXRwV2tTQzU1cmE5d0FTQ1FUZVdQVTFiUWdBVVVoQmZQYw?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-c4e55a2b982d1f",
-      "primary_theme": "AMD",
-      "related_themes": [],
-      "companies": [
-        "AMD"
-      ],
-      "headline": "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here's What It Could Mean for the Stock - 24/7 Wall St.",
-      "event_time": "2026-11-27T16:33:00+00:00",
-      "published_time": "2026-11-27T16:33:00+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885144+00:00",
-      "facts": [
-        "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here's What It Could Mean for the Stock - 24/7 Wall St."
-      ],
-      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
-      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "AMD için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning AMD passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Nvidia rekabeti",
-          "Brüt marj baskısı",
-          "Ürün geçiş riski",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Competition from Nvidia",
-          "Gross-margin pressure",
-          "Product-transition risk",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "GROWTH",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "24/7 Wall St.",
-          "title": "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here's What It Could Mean for the Stock - 24/7 Wall St.",
-          "published_at": "2026-11-27T16:33:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYUNqa052c2tFdV9UR0o1SEpsbTZkMDdGWjJtVFFlTjFiaF9LakZGQVRycDVfOWExNnlRTHpjRVBra3BERUpCeVJXYV8wSzVpT1BxdXJpNG9GSFJoVnZNM05JUkVhM09kbzNRdGJSV29xQTllRmdFYTJjNUh6aW85NUMxbXNJMXJxa1htQWgtQXZuLXRoeWJGcTctZzRwYmZXN0lCZi1UdWtRUS05Y0dQREhnWm56TzYtWmozMjcxTTRpUFRPRUJaVVJLSVFFdw?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-b71f34aeb0d551",
+      "event_id": "evt-c70d95c514ff1a",
       "primary_theme": "PLTR",
       "related_themes": [],
       "companies": [
         "PLTR"
       ],
-      "headline": "Poland To Sign AI Decision-support Software Contract With Palantir - Dataconomy",
-      "event_time": "2026-11-27T16:27:36+00:00",
-      "published_time": "2026-11-27T16:27:36+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885185+00:00",
+      "headline": "Palantir FDP contract to end in March 2029 - Healthcare Management Magazine",
+      "event_time": "2026-11-29T10:29:23+00:00",
+      "published_time": "2026-11-29T10:29:23+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620403+00:00",
       "facts": [
-        "Poland To Sign AI Decision-support Software Contract With Palantir - Dataconomy"
+        "Palantir FDP contract to end in March 2029 - Healthcare Management Magazine"
       ],
       "why_it_matters": "Palantir yatırım tezinin ana sürücüleri: AIP ticari müşteri büyümesi; Kamu sözleşmeleri; Marj ve serbest nakit akışı.",
       "why_it_matters_en": "Key drivers of the Palantir investment thesis: AIP commercial-customer growth; Government contracts; Margins and free cash flow.",
@@ -1499,30 +473,30 @@
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Dataconomy",
-          "title": "Poland To Sign AI Decision-support Software Contract With Palantir - Dataconomy",
-          "published_at": "2026-11-27T16:27:36+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkp1VzlhNVV5SUdvVENGQ3BwZF9RQVU4Z3RyNWFiaW4yYVplQkNWcG04WkpPcHp0RHE1N0k1ekVPN2Y1VmpOekpDdHF0SF9Lemp2b0FYZkZqRmZjRWpiR09SM2hhN3dMTkxUQ1JMdkd0WDBKX05vai1nZWhLR1NTemVtVk9wWDR0d096cGRxQXJyeGxnM0g0?oc=5",
+          "publisher": "Healthcare Management Magazine",
+          "title": "Palantir FDP contract to end in March 2029 - Healthcare Management Magazine",
+          "published_at": "2026-11-29T10:29:23+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJWcTNBbzdDeVU2bzM1UFh4TlJmTFVNbzhkaE5nRVNOTWJjbXlLeTdWVkNuUUQtODVCa3o4UkJlaUhsd2dnUjVrUVcyLThCX1hLV3E2ZG45SWY2UnV1MXIzSlVqYUQwLVJLd3Nrc0hLR01JdmNXVEtQdHNldjh6Zw?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-bed450729b5318",
-      "primary_theme": "VRT",
+      "event_id": "evt-fbe11c48629e7b",
+      "primary_theme": "MRVL",
       "related_themes": [],
       "companies": [
-        "VRT"
+        "MRVL"
       ],
-      "headline": "3 Growth Stocks With Earnings Growth Up To 86% To Watch - Yahoo Finance",
-      "event_time": "2026-11-27T16:13:08+00:00",
-      "published_time": "2026-11-27T16:13:08+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885204+00:00",
+      "headline": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+      "event_time": "2026-11-29T08:41:35+00:00",
+      "published_time": "2026-11-29T08:41:35+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620426+00:00",
       "facts": [
-        "3 Growth Stocks With Earnings Growth Up To 86% To Watch - Yahoo Finance"
+        "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance"
       ],
-      "why_it_matters": "Vertiv yatırım tezinin ana sürücüleri: Veri merkezi güç ve soğutma siparişleri; Sipariş birikimi; Fiyatlama ve marj.",
-      "why_it_matters_en": "Key drivers of the Vertiv investment thesis: Data-center power and cooling orders; Order backlog; Pricing and margins.",
+      "why_it_matters": "Marvell Technology yatırım tezinin ana sürücüleri: Özel AI silikon siparişleri; Veri merkezi ağ ve optik talebi; Müşteri programlarının ölçeklenmesi.",
+      "why_it_matters_en": "Key drivers of the Marvell Technology investment thesis: Custom AI silicon orders; Data-center networking and optical demand; Scaling of customer programs.",
       "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
       "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
       "thesis_impact": "THESIS_UNCHANGED",
@@ -1533,21 +507,21 @@
         "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
         "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
         "reasons": [
-          "Vertiv için son 24 saatte önem filtresini geçen gelişme"
+          "Marvell Technology için son 24 saatte önem filtresini geçen gelişme"
         ],
         "reasons_en": [
-          "A development concerning Vertiv passed the materiality filter in the last 24 hours"
+          "A development concerning Marvell Technology passed the materiality filter in the last 24 hours"
         ],
         "risks": [
-          "Yüksek değerleme",
-          "Tedarik ve proje uygulaması",
-          "Sipariş normalleşmesi",
+          "Müşteri yoğunlaşması",
+          "Program gecikmeleri",
+          "Yüksek beklenti ve değerleme",
           "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
         ],
         "risks_en": [
-          "High valuation",
-          "Supply and project execution",
-          "Order normalization",
+          "Customer concentration",
+          "Program delays",
+          "High expectations and valuation",
           "A headline alone does not fully measure the financial effect"
         ]
       },
@@ -1557,29 +531,29 @@
         {
           "source_type": "SECONDARY_NEWS",
           "publisher": "Yahoo Finance",
-          "title": "3 Growth Stocks With Earnings Growth Up To 86% To Watch - Yahoo Finance",
-          "published_at": "2026-11-27T16:13:08+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2ZJQ3Rxd3NVOEtiMURuUVFhdnE1SFl1VlBZRXFBWmpZUG9LQ1NvcEN2M2hUT1RjOUJvR25vZWhZdnY5c1A5T0NQb182cFpPelA2c3lNNjFZQjFaMEVKQ1htbnZwdU93a0R2MGU0YkZabW9BaHZ4S3JYRUxXMmZ5Tm01aGE0eGZxdzR0Y1ZNVXhNaDdLUmo4Y1hqQzk?oc=5",
+          "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+          "published_at": "2026-11-29T08:41:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-66f00d738821c1",
-      "primary_theme": "VRT",
+      "event_id": "evt-fe3aabf8d99fe6",
+      "primary_theme": "LUNR",
       "related_themes": [],
       "companies": [
-        "VRT"
+        "LUNR"
       ],
-      "headline": "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
-      "event_time": "2026-11-27T15:30:20+00:00",
-      "published_time": "2026-11-27T15:30:20+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885222+00:00",
+      "headline": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+      "event_time": "2026-11-29T08:41:35+00:00",
+      "published_time": "2026-11-29T08:41:35+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620450+00:00",
       "facts": [
-        "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound? - Yahoo Finance"
+        "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance"
       ],
-      "why_it_matters": "Vertiv yatırım tezinin ana sürücüleri: Veri merkezi güç ve soğutma siparişleri; Sipariş birikimi; Fiyatlama ve marj.",
-      "why_it_matters_en": "Key drivers of the Vertiv investment thesis: Data-center power and cooling orders; Order backlog; Pricing and margins.",
+      "why_it_matters": "Intuitive Machines yatırım tezinin ana sürücüleri: NASA ve ticari sözleşmeler; Görev başarısı ve fırlatma takvimi; Nakit tüketimi ve yeni finansman.",
+      "why_it_matters_en": "Key drivers of the Intuitive Machines investment thesis: NASA and commercial contracts; Mission success and launch schedule; Cash consumption and new financing.",
       "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
       "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
       "thesis_impact": "THESIS_UNCHANGED",
@@ -1590,21 +564,249 @@
         "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
         "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
         "reasons": [
-          "Vertiv için son 24 saatte önem filtresini geçen gelişme"
+          "Intuitive Machines için son 24 saatte önem filtresini geçen gelişme"
         ],
         "reasons_en": [
-          "A development concerning Vertiv passed the materiality filter in the last 24 hours"
+          "A development concerning Intuitive Machines passed the materiality filter in the last 24 hours"
         ],
         "risks": [
-          "Yüksek değerleme",
-          "Tedarik ve proje uygulaması",
-          "Sipariş normalleşmesi",
+          "Görev gecikmesi veya başarısızlığı",
+          "Yüksek volatilite",
+          "Sermaye sulanması",
           "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
         ],
         "risks_en": [
-          "High valuation",
-          "Supply and project execution",
-          "Order normalization",
+          "Mission delay or failure",
+          "High volatility",
+          "Equity dilution",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "SPECULATIVE",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Yahoo Finance",
+          "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+          "published_at": "2026-11-29T08:41:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-b75e7098bbc882",
+      "primary_theme": "DLR",
+      "related_themes": [],
+      "companies": [
+        "DLR"
+      ],
+      "headline": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027 (NASDAQ:DTCR) - Seeking Alpha",
+      "event_time": "2026-11-29T04:07:38+00:00",
+      "published_time": "2026-11-29T04:07:38+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620471+00:00",
+      "facts": [
+        "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027 (NASDAQ:DTCR) - Seeking Alpha"
+      ],
+      "why_it_matters": "Digital Realty yatırım tezinin ana sürücüleri: Yeni kiralama hacmi; Veri merkezi kapasitesi; Fonlama ve ortak girişimler.",
+      "why_it_matters_en": "Key drivers of the Digital Realty investment thesis: New leasing volume; Data-center capacity; Funding and joint ventures.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Digital Realty için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Digital Realty passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Faiz ve borç maliyeti",
+          "Arz ve kira rekabeti",
+          "Proje teslimat riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Interest and debt costs",
+          "Supply and leasing competition",
+          "Project-delivery risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Seeking Alpha",
+          "title": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027 (NASDAQ:DTCR) - Seeking Alpha",
+          "published_at": "2026-11-29T04:07:38+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlVUSnRoVXRzOEEzbWFlZHZRajN5cnFiOG1wbTFoVDVfSnB6a1hjcDliOEdXQm5YSlBLb1pyemRnaUNNTl9rNHZreW5vSnR6Z1MzN0haLWczTXBta1Z5QlFJd1lGRVI1UmhlVUttRTR2QS1lV0ZITkRBLTB2d2RVUG1OcndMNWpPOU9Kb0tzRHVtVkU?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-a631931069ec50",
+      "primary_theme": "GOOGL",
+      "related_themes": [],
+      "companies": [
+        "GOOGL"
+      ],
+      "headline": "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop - Benzinga",
+      "event_time": "2026-11-29T02:34:31+00:00",
+      "published_time": "2026-11-29T02:34:31+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620498+00:00",
+      "facts": [
+        "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop - Benzinga"
+      ],
+      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
+      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek sermaye harcaması",
+          "Antitröst ve regülasyon",
+          "AI rekabeti",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High capital expenditure",
+          "Antitrust and regulation",
+          "AI competition",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Benzinga",
+          "title": "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop - Benzinga",
+          "published_at": "2026-11-29T02:34:31+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFpMVVk0blpGdGp6QklfSV9qeEFKYnh5aFdTY0pMZzd4MVBUUElQQlJlQ0dNUmhqekt0WWt3QzQ2VVBOcEQtQzJxcE50M2tpZkVyNHd2c1ZfbkEyX1ZqZTFqMjJKai1wVVhVcXdZNF96QWxSR3llV0dLb296SHhCSldhWlYyQQ?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-42b21eee18c378",
+      "primary_theme": "GOOGL",
+      "related_themes": [],
+      "companies": [
+        "GOOGL"
+      ],
+      "headline": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey",
+      "event_time": "2026-11-29T00:38:04+00:00",
+      "published_time": "2026-11-29T00:38:04+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620531+00:00",
+      "facts": [
+        "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey"
+      ],
+      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
+      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek sermaye harcaması",
+          "Antitröst ve regülasyon",
+          "AI rekabeti",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High capital expenditure",
+          "Antitrust and regulation",
+          "AI competition",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "TradingKey",
+          "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey",
+          "published_at": "2026-11-29T00:38:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-a6cbe5ce53be5e",
+      "primary_theme": "MRVL",
+      "related_themes": [],
+      "companies": [
+        "MRVL"
+      ],
+      "headline": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey",
+      "event_time": "2026-11-29T00:38:04+00:00",
+      "published_time": "2026-11-29T00:38:04+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620560+00:00",
+      "facts": [
+        "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey"
+      ],
+      "why_it_matters": "Marvell Technology yatırım tezinin ana sürücüleri: Özel AI silikon siparişleri; Veri merkezi ağ ve optik talebi; Müşteri programlarının ölçeklenmesi.",
+      "why_it_matters_en": "Key drivers of the Marvell Technology investment thesis: Custom AI silicon orders; Data-center networking and optical demand; Scaling of customer programs.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Marvell Technology için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Marvell Technology passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Müşteri yoğunlaşması",
+          "Program gecikmeleri",
+          "Yüksek beklenti ve değerleme",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Customer concentration",
+          "Program delays",
+          "High expectations and valuation",
           "A headline alone does not fully measure the financial effect"
         ]
       },
@@ -1613,27 +815,84 @@
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Yahoo Finance",
-          "title": "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
-          "published_at": "2026-11-27T15:30:20+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZV81Rm1YaFhOZ1c4TVotMXRqSTBqMm1rT2M2aUcyb2ZnazNoOWE5cXZDNW80ejVHQXpndENBeEx0b0xpRkM1c0Z1WW5WV2w5WUxKamdNTUFFWDJyS29MVG9tMFlidW43MS05Y2hmTk9iZWhQLVVKdlNJTHdqSFE0YnktNmg4d2s0c1h3ZVZ3?oc=5",
+          "publisher": "TradingKey",
+          "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey",
+          "published_at": "2026-11-29T00:38:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
           "primary_source": false
         }
       ]
     },
     {
-      "event_id": "evt-ec9732e0615f27",
+      "event_id": "evt-8d66bdf6d48264",
+      "primary_theme": "SNDK",
+      "related_themes": [],
+      "companies": [
+        "SNDK"
+      ],
+      "headline": "Roundhill Memory ETF Sheds $2.3 Billion in November as Four-Month Redemption Streak Deepens - BigGo Finance",
+      "event_time": "2026-11-28T23:05:00+00:00",
+      "published_time": "2026-11-28T23:05:00+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620586+00:00",
+      "facts": [
+        "Roundhill Memory ETF Sheds $2.3 Billion in November as Four-Month Redemption Streak Deepens - BigGo Finance"
+      ],
+      "why_it_matters": "SanDisk yatırım tezinin ana sürücüleri: NAND fiyat döngüsü; Kurumsal depolama talebi; Ürün karması.",
+      "why_it_matters_en": "Key drivers of the SanDisk investment thesis: NAND pricing cycle; Enterprise-storage demand; Product mix.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "SanDisk için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning SanDisk passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Bellek fiyat oynaklığı",
+          "Kapasite fazlası",
+          "Rekabet ve teknoloji geçişi",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Memory-price volatility",
+          "Excess capacity",
+          "Competition and technology transition",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "BigGo Finance",
+          "title": "Roundhill Memory ETF Sheds $2.3 Billion in November as Four-Month Redemption Streak Deepens - BigGo Finance",
+          "published_at": "2026-11-28T23:05:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwckozRnRkdkxHSHpaQWhHM3Z2clotQTJyblNpNVpKUkw3Rmk2U1dBUnNQZ1gwazhSTHk1NWhLMEdab0JBY2RTRXc2Sm9ZTDhsc3hlSnlGZXR0aGxLblFNazJwQlUtbTU0c29mUFJiZFJIX2VCYnc?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-87bfbf5792da16",
       "primary_theme": "AMZN",
       "related_themes": [],
       "companies": [
         "AMZN"
       ],
-      "headline": "FCC authorizes SpaceX to launch up to a million data center satellites - Pasquale Pillitteri",
-      "event_time": "2026-11-27T15:19:48+00:00",
-      "published_time": "2026-11-27T15:19:48+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885243+00:00",
+      "headline": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times",
+      "event_time": "2026-11-28T21:29:16+00:00",
+      "published_time": "2026-11-28T21:29:16+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620609+00:00",
       "facts": [
-        "FCC authorizes SpaceX to launch up to a million data center satellites - Pasquale Pillitteri"
+        "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times"
       ],
       "why_it_matters": "Amazon yatırım tezinin ana sürücüleri: AWS büyümesi; AI altyapı kapasitesi; Perakende operasyon marjı.",
       "why_it_matters_en": "Key drivers of the Amazon investment thesis: AWS growth; AI infrastructure capacity; Retail operating margin.",
@@ -1670,10 +929,922 @@
       "sources": [
         {
           "source_type": "SECONDARY_NEWS",
-          "publisher": "Pasquale Pillitteri",
-          "title": "FCC authorizes SpaceX to launch up to a million data center satellites - Pasquale Pillitteri",
-          "published_at": "2026-11-27T15:19:48+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0MtY1h4dEhXU1ZQamwwalN0U2I0eTFUY2dFekNDRXY5S0ZYSFhqcjd6TTUwWl9nQnlyWmZrc1lTQ1FvRGRjMklJOWZKQ2FaYXFaQlBHcGVkVlhjOUk3RTZMWUU3ekZCeWh5RVJzVTFEQVpiYmxHdkg0N1RLV0s1N0U2MkpiTGZmX3c2WlB1OG1XZEtCbmhlREFPQU8?oc=5",
+          "publisher": "Latin Times",
+          "title": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times",
+          "published_at": "2026-11-28T21:29:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2Z6MmZxRjlzNk5FM2NQeUtHTGxYZ2wtaks1VnRBM1YybWZkY2h3RGtMTU5WV1U4UVVucmRVeFIwZmsxcW5pVHlCTnVRRFlMa0lCUnhrazd2b251UWFFMHhCU21CdnF3OHpVYUhBWVhkWG8yQWJBQnpRbzF6MTgtVXhGTQ?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-1d89bd6302d3d9",
+      "primary_theme": "GOOGL",
+      "related_themes": [],
+      "companies": [
+        "GOOGL"
+      ],
+      "headline": "Microsoft (MSFT) Surged 8% After Earnings - Azure Hit 43%, Copilot 30M Seats, Capex Steady - TradingKey",
+      "event_time": "2026-11-28T17:25:51+00:00",
+      "published_time": "2026-11-28T17:25:51+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620631+00:00",
+      "facts": [
+        "Microsoft (MSFT) Surged 8% After Earnings - Azure Hit 43%, Copilot 30M Seats, Capex Steady - TradingKey"
+      ],
+      "why_it_matters": "Alphabet yatırım tezinin ana sürücüleri: Google Cloud büyümesi; AI ürünlerinin gelirleştirilmesi; Reklam ve veri merkezi yatırımları.",
+      "why_it_matters_en": "Key drivers of the Alphabet investment thesis: Google Cloud growth; Monetization of AI products; Advertising and data-center investment.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Alphabet için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Alphabet passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek sermaye harcaması",
+          "Antitröst ve regülasyon",
+          "AI rekabeti",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High capital expenditure",
+          "Antitrust and regulation",
+          "AI competition",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "TradingKey",
+          "title": "Microsoft (MSFT) Surged 8% After Earnings - Azure Hit 43%, Copilot 30M Seats, Capex Steady - TradingKey",
+          "published_at": "2026-11-28T17:25:51+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaF9pM0tpSHRxU3cyUjR3cng0bElLN09DQlR0QmJLZkptZ3FSUDQwZG9BR3lCdGtyckdjenRQYjR3V2pFdFZsSjJ5aldIM1RiTXFDZjlzTy1XckdramlEZ0pSSmpNdG1jbktESU9JR25wVWQycHNWVnIxY183blRURzU2Q0l0SHlwcXRQNW9xdmcwRkJWWFlzeVBNVUpIcFYyVWVWQWxUc0lWTVpGVE5LejExUjJfcUVBT0NMel96ckpyWDVuSUdXX0FpLUlmekhRTi1YSUpB?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-2335addc9fd104",
+      "primary_theme": "VST",
+      "related_themes": [],
+      "companies": [
+        "VST"
+      ],
+      "headline": "Vistra (VST) Q3 2026 Earnings Call Transcript - Fortune",
+      "event_time": "2026-11-28T17:11:33+00:00",
+      "published_time": "2026-11-28T17:11:33+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620651+00:00",
+      "facts": [
+        "Vistra (VST) Q3 2026 Earnings Call Transcript - Fortune"
+      ],
+      "why_it_matters": "Vistra yatırım tezinin ana sürücüleri: Elektrik fiyatları ve üretim portföyü; Veri merkezi talebi; Sermaye tahsisi.",
+      "why_it_matters_en": "Key drivers of the Vistra investment thesis: Power prices and generation portfolio; Data-center demand; Capital allocation.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Vistra için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Vistra passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Emtia fiyat oynaklığı",
+          "Regülasyon",
+          "Santral operasyon riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Commodity-price volatility",
+          "Regulation",
+          "Plant-operating risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Fortune",
+          "title": "Vistra (VST) Q3 2026 Earnings Call Transcript - Fortune",
+          "published_at": "2026-11-28T17:11:33+00:00",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nenhrNmVSTWtubUY5ZVc0bEZqR1ZWSmoxc3gyWWJJSHR2ZW85TlF0bGVFaUpKZ29ndU44Y3RpNC1ZVC1iekVmcTNrdGhiVVlxWnhNUS1iM0JXRGE2WGRXSDRYYWxGZTc1OEs0?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-8ca348d23cbe8f",
+      "primary_theme": "LUNR",
+      "related_themes": [],
+      "companies": [
+        "LUNR"
+      ],
+      "headline": "DELL Stock Heads For Worst Month Since 2021: Morningstar Sees Risk Ahead For Dell Despite AI-Led Earnings Beat - Stocktwits",
+      "event_time": "2026-11-28T15:05:55+00:00",
+      "published_time": "2026-11-28T15:05:55+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620674+00:00",
+      "facts": [
+        "DELL Stock Heads For Worst Month Since 2021: Morningstar Sees Risk Ahead For Dell Despite AI-Led Earnings Beat - Stocktwits"
+      ],
+      "why_it_matters": "Intuitive Machines yatırım tezinin ana sürücüleri: NASA ve ticari sözleşmeler; Görev başarısı ve fırlatma takvimi; Nakit tüketimi ve yeni finansman.",
+      "why_it_matters_en": "Key drivers of the Intuitive Machines investment thesis: NASA and commercial contracts; Mission success and launch schedule; Cash consumption and new financing.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Intuitive Machines için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Intuitive Machines passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Görev gecikmesi veya başarısızlığı",
+          "Yüksek volatilite",
+          "Sermaye sulanması",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Mission delay or failure",
+          "High volatility",
+          "Equity dilution",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "SPECULATIVE",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Stocktwits",
+          "title": "DELL Stock Heads For Worst Month Since 2021: Morningstar Sees Risk Ahead For Dell Despite AI-Led Earnings Beat - Stocktwits",
+          "published_at": "2026-11-28T15:05:55+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUklVdjFUTHpvb2FuNGhHNGRDSkNIeVFFUmhwNnlYMnNjb1pVSXQ0N0FKczlDZjByUkxxSTFvQmhmMTlqVW94WUZBT0lDVVE0YWdsOC1XTloyT0p4U0ZPc0hDMXhKSTBmR0QyZHhGYjdGMW1JblVsLWM1Tkx4ZkFWaEU1VzJ2YllKaTUtYnRkUzU3Zzk3bDdmZFdwb2JhVk1NQkNLMEVIanFqRVRZTmZDcldtOFlvWUY1S1BYSHZWUDhvV2RXRXhsNmJIOGIybVlpXzRUUjhLNnlhcktkcFNsdnV0RXFoZ0cxa0FEVm1OVnpIYmpxdmNHdko2dGx1UEhnZC1j?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-24b91d9f6c7e07",
+      "primary_theme": "AMZN",
+      "related_themes": [],
+      "companies": [
+        "AMZN"
+      ],
+      "headline": "Abilene contractors say AI data centers are drawing away workers with higher pay - Superpower Daily",
+      "event_time": "2026-11-28T14:37:18+00:00",
+      "published_time": "2026-11-28T14:37:18+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620698+00:00",
+      "facts": [
+        "Abilene contractors say AI data centers are drawing away workers with higher pay - Superpower Daily"
+      ],
+      "why_it_matters": "Amazon yatırım tezinin ana sürücüleri: AWS büyümesi; AI altyapı kapasitesi; Perakende operasyon marjı.",
+      "why_it_matters_en": "Key drivers of the Amazon investment thesis: AWS growth; AI infrastructure capacity; Retail operating margin.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Amazon için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Amazon passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Sermaye harcaması yoğunluğu",
+          "Bulut rekabeti",
+          "Tüketici talebi",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Capital-expenditure intensity",
+          "Cloud competition",
+          "Consumer demand",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Superpower Daily",
+          "title": "Abilene contractors say AI data centers are drawing away workers with higher pay - Superpower Daily",
+          "published_at": "2026-11-28T14:37:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnZjbmxJUE54SDRaeGhPU0VSS3U3aWxFWWhYbUtkRmFBdnNzNS1KU2hFQjI5V1Q2OGpxSktLeXBlNWlOUFB5cTROY21mLTlueHM3UEl6eTdIRmRNbEl5RDVqT2RndVBXaVRiWlhjR1lWMjFDbFVrdjFWc2NITnhsTkRIZHBvY1IwdDItd09BTmMtTDhpQWhMVENNYjc0cnRTSFoyYTNzUTF5dU1lYXY4N0FyV20?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-2aacf0da13f42b",
+      "primary_theme": "NVDA",
+      "related_themes": [],
+      "companies": [
+        "NVDA"
+      ],
+      "headline": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
+      "event_time": "2026-11-29T11:09:12+00:00",
+      "published_time": "2026-11-29T11:09:12+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620722+00:00",
+      "facts": [
+        "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance"
+      ],
+      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
+      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Değerleme ve beklenti riski",
+          "İhracat kısıtları",
+          "Tedarik ve müşteri yoğunlaşması",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Valuation and expectations risk",
+          "Export restrictions",
+          "Supply and customer concentration",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Yahoo Finance",
+          "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
+          "published_at": "2026-11-29T11:09:12+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1QTnM5aVdtVnI2TXQ0ZFpXaENIcGhUZU5jd1lQR25xdzFLNlhMV0tidW5Oajk0WDZPZ1dac0VPb3N0LXB2QnZnTk9hNnVrUlUxT1Uwcy1lZk5MWG8wa0duRUNvRXRybThfeDlEZks4QTZCSVVpanpmd3R6Umw1VmNTUGR1d1kteF9nVnBJRVVUTjFuQ3NVN1NR?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-e443cae12cce64",
+      "primary_theme": "AMD",
+      "related_themes": [],
+      "companies": [
+        "AMD"
+      ],
+      "headline": "5,733 Shares in Advanced Micro Devices, Inc. $AMD Bought by Quantitative Investment Management LLC - MarketBeat",
+      "event_time": "2026-11-29T11:03:42+00:00",
+      "published_time": "2026-11-29T11:03:42+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620746+00:00",
+      "facts": [
+        "5,733 Shares in Advanced Micro Devices, Inc. $AMD Bought by Quantitative Investment Management LLC - MarketBeat"
+      ],
+      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
+      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "AMD için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning AMD passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Nvidia rekabeti",
+          "Brüt marj baskısı",
+          "Ürün geçiş riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Competition from Nvidia",
+          "Gross-margin pressure",
+          "Product-transition risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "MarketBeat",
+          "title": "5,733 Shares in Advanced Micro Devices, Inc. $AMD Bought by Quantitative Investment Management LLC - MarketBeat",
+          "published_at": "2026-11-29T11:03:42+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHg0RjFYT2xLcFFwXzEzYVRoU1FmQUdBMkdVYVpyN3gtMGw4QlpFdk5xcmlnbzBRWUFjWkhBWWUwVExib2ZVU25kQVo5NGVXNURscl8zUmF3akp0ZHhuenA4OE9jZEdtQ0s4VmhkUkxJRThJdlVkZDMtVG9zcm9hS0JRdWptampJZjVvNFY1Wl9oZktJbUJDYUYtNHZmVUNxeERyeW9TNnphWlA1UEpETmh2eVdGbnpLRmpiTWdRWHhsdTBUQWZjZnl3aTh2eUpycHh1SHZuUWV2bVpBOGwzSkhrem5yeEVNcXRB?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-4937684948cea5",
+      "primary_theme": "NVDA",
+      "related_themes": [],
+      "companies": [
+        "NVDA"
+      ],
+      "headline": "GOP, Trump on course to clash over chip export controls - The Hill",
+      "event_time": "2026-11-29T11:00:00+00:00",
+      "published_time": "2026-11-29T11:00:00+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620769+00:00",
+      "facts": [
+        "GOP, Trump on course to clash over chip export controls - The Hill"
+      ],
+      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
+      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Değerleme ve beklenti riski",
+          "İhracat kısıtları",
+          "Tedarik ve müşteri yoğunlaşması",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Valuation and expectations risk",
+          "Export restrictions",
+          "Supply and customer concentration",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "The Hill",
+          "title": "GOP, Trump on course to clash over chip export controls - The Hill",
+          "published_at": "2026-11-29T11:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-08758b518bd059",
+      "primary_theme": "NVDA",
+      "related_themes": [],
+      "companies": [
+        "NVDA"
+      ],
+      "headline": "Huang to Testify on AI Chip Export Controls - Wisevoter",
+      "event_time": "2026-11-29T10:13:21+00:00",
+      "published_time": "2026-11-29T10:13:21+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620788+00:00",
+      "facts": [
+        "Huang to Testify on AI Chip Export Controls - Wisevoter"
+      ],
+      "why_it_matters": "Nvidia yatırım tezinin ana sürücüleri: AI hızlandırıcı talebi; Veri merkezi geliri ve marjları; Yeni GPU platformlarının üretim takvimi.",
+      "why_it_matters_en": "Key drivers of the Nvidia investment thesis: AI accelerator demand; Data-center revenue and margins; Production schedule of new GPU platforms.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Nvidia için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Nvidia passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Değerleme ve beklenti riski",
+          "İhracat kısıtları",
+          "Tedarik ve müşteri yoğunlaşması",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Valuation and expectations risk",
+          "Export restrictions",
+          "Supply and customer concentration",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Wisevoter",
+          "title": "Huang to Testify on AI Chip Export Controls - Wisevoter",
+          "published_at": "2026-11-29T10:13:21+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0JKVFF1bTB0ellmaFg2MUQ4dEZGZE5ES0pwYXRKTDlfcFRqRVhZbFM2XzJyX2IxeURHdVU0NVhUcHVBS1p3V1h0eDFLSldnLTVVWXNKY0V0UHZCM1pKNVJhTktLQzBJQ0t1bkd3ZXpHZFJxeTdFdlpOUThIQUJ6LWhwTExwdw?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-63b06a0a703cd5",
+      "primary_theme": "TSLA",
+      "related_themes": [],
+      "companies": [
+        "TSLA"
+      ],
+      "headline": "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows - Crypto Briefing",
+      "event_time": "2026-11-29T09:01:26+00:00",
+      "published_time": "2026-11-29T09:01:26+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620809+00:00",
+      "facts": [
+        "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows - Crypto Briefing"
+      ],
+      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
+      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Tesla için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Tesla passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Marj baskısı",
+          "Talep ve rekabet",
+          "Regülasyon ve uygulama riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Margin pressure",
+          "Demand and competition",
+          "Regulatory and execution risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Crypto Briefing",
+          "title": "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows - Crypto Briefing",
+          "published_at": "2026-11-29T09:01:26+00:00",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-67741f38cb116f",
+      "primary_theme": "PLTR",
+      "related_themes": [],
+      "companies": [
+        "PLTR"
+      ],
+      "headline": "Europe has no alternative to Palantir, says Alex Karp after Poland's $300M Maven deal - Dealroom",
+      "event_time": "2026-11-29T07:08:34+00:00",
+      "published_time": "2026-11-29T07:08:34+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620830+00:00",
+      "facts": [
+        "Europe has no alternative to Palantir, says Alex Karp after Poland's $300M Maven deal - Dealroom"
+      ],
+      "why_it_matters": "Palantir yatırım tezinin ana sürücüleri: AIP ticari müşteri büyümesi; Kamu sözleşmeleri; Marj ve serbest nakit akışı.",
+      "why_it_matters_en": "Key drivers of the Palantir investment thesis: AIP commercial-customer growth; Government contracts; Margins and free cash flow.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Palantir için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Palantir passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek değerleme",
+          "Sözleşme zamanlaması",
+          "Hisse bazlı ödeme",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High valuation",
+          "Contract timing",
+          "Stock-based compensation",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Dealroom",
+          "title": "Europe has no alternative to Palantir, says Alex Karp after Poland's $300M Maven deal - Dealroom",
+          "published_at": "2026-11-29T07:08:34+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUldqekJCaXJ2TncySzNKZG8wUURTLTYzT1JVOFF2dGN2ZTlQbUxpVml2c1pPazBxSUhSRFJZR2dwRkJzQzBsXzd2dEJNYmM2Uldubm1JSVA1dkhPRXJiSXRneGYweWV0ckJwcnAzYUxCQWRPVGVPVmtqZ1hEYnR6eEtrTzZqZWZkVW90LVhUV3h0TnhHM1NJa1ZMeFdsV0s4cnhzZmkyVk5nWFEybE1qeGZVTjZCaVB2?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-ba0117ecc92579",
+      "primary_theme": "TSLA",
+      "related_themes": [],
+      "companies": [
+        "TSLA"
+      ],
+      "headline": "Texas Democrats Eye SpaceX: 456 Launches, $24B Data Center - shattered.io",
+      "event_time": "2026-11-29T02:49:22+00:00",
+      "published_time": "2026-11-29T02:49:22+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620853+00:00",
+      "facts": [
+        "Texas Democrats Eye SpaceX: 456 Launches, $24B Data Center - shattered.io"
+      ],
+      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
+      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Tesla için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Tesla passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Marj baskısı",
+          "Talep ve rekabet",
+          "Regülasyon ve uygulama riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Margin pressure",
+          "Demand and competition",
+          "Regulatory and execution risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "shattered.io",
+          "title": "Texas Democrats Eye SpaceX: 456 Launches, $24B Data Center - shattered.io",
+          "published_at": "2026-11-29T02:49:22+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNXRVemtIc3pKNXFXOU16aEdsQUJEQmIycFBCeEUzNjVMdmJ6SFgzeU1qSFVRdGM3MGdDVEdFM2RqTEw3YkhadFF2RzJSc1VjRkx5X2hQRlpvNlh1bDctYzhHdXFzMWg4dWtIS0stODdFY1VjNzhoVlBIN3lNR0J4X0JHbjNqbUw2dWdRREFqX0tlVXk5SFBfRUVBa0RuV28?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-113a368631dc0e",
+      "primary_theme": "PLTR",
+      "related_themes": [],
+      "companies": [
+        "PLTR"
+      ],
+      "headline": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey",
+      "event_time": "2026-11-29T01:38:59+00:00",
+      "published_time": "2026-11-29T01:38:59+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620876+00:00",
+      "facts": [
+        "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey"
+      ],
+      "why_it_matters": "Palantir yatırım tezinin ana sürücüleri: AIP ticari müşteri büyümesi; Kamu sözleşmeleri; Marj ve serbest nakit akışı.",
+      "why_it_matters_en": "Key drivers of the Palantir investment thesis: AIP commercial-customer growth; Government contracts; Margins and free cash flow.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Palantir için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Palantir passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek değerleme",
+          "Sözleşme zamanlaması",
+          "Hisse bazlı ödeme",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High valuation",
+          "Contract timing",
+          "Stock-based compensation",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "TradingKey",
+          "title": "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey",
+          "published_at": "2026-11-29T01:38:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTc5YmZsSUtnQkZLNTYwNVFJSkh2R0tRMTRCanpxSXVaenQ2V1o4MTNRaXNtZkh3ZU9tMDA0STdzaEdXeHNHeThCZjNBckFrQzZ1R0RsWTJJd3l2Y05PYWRMUWZkU3FrdEdRLUc2Qi11Q19HeG5yeFl3bkJhZDB5TWRLbktZZFZxd2wya2s5Z1VOQWFrbjRpUWpRbHltVFlVODdYTGM1YnY5V0xHdHpISW16LUdNVnQxM2ZYRkd0TWUzaGtJMVFOX2gyMDlWaUZXdVdQSURubFpkY3RvYkhxcXd3UDh6VldRT2hZVHFpdTQ0a3lUdGVCV2t6UXI?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-d8627f55e59155",
+      "primary_theme": "LRCX",
+      "related_themes": [],
+      "companies": [
+        "LRCX"
+      ],
+      "headline": "Atlassian Stock And 2 US Growth Names Tied To The Automation Profit Trend - Simply Wall St",
+      "event_time": "2026-11-28T21:10:05+00:00",
+      "published_time": "2026-11-28T21:10:05+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620898+00:00",
+      "facts": [
+        "Atlassian Stock And 2 US Growth Names Tied To The Automation Profit Trend - Simply Wall St"
+      ],
+      "why_it_matters": "Lam Research yatırım tezinin ana sürücüleri: Yarı iletken ekipman harcamaları; HBM ve ileri bellek yatırımları; Servis gelirleri.",
+      "why_it_matters_en": "Key drivers of the Lam Research investment thesis: Semiconductor-equipment spending; HBM and advanced-memory investment; Service revenue.",
+      "investment_meaning": "Araştırma görünümü pozitif yönde değişti; finansal etki ve değerleme teyit edilmelidir.",
+      "investment_meaning_en": "The research view improved; the financial impact and valuation must still be confirmed.",
+      "thesis_impact": "THESIS_STRENGTHENED",
+      "research_view": {
+        "rating": "POSITIVE",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Araştırma görünümü pozitif yönde değişti; finansal etki ve değerleme teyit edilmelidir.",
+        "summary_en": "The research view improved; the financial impact and valuation must still be confirmed.",
+        "reasons": [
+          "Lam Research için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Lam Research passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Çip yatırım döngüsü",
+          "Çin kısıtlamaları",
+          "Müşteri capex kesintileri",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Chip investment cycle",
+          "China restrictions",
+          "Customer capex cuts",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "ESTABLISHED",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Simply Wall St",
+          "title": "Atlassian Stock And 2 US Growth Names Tied To The Automation Profit Trend - Simply Wall St",
+          "published_at": "2026-11-28T21:10:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN19GT0NyWGNKQUthMzltUkhsMWo2YkNiWmNUSzJjOE9wVVZFN0FBbGFMM1RPeTVYank1eFpxbUViaUpYYTNaS2VlS2xKSEVGVldybi1tYjdvNXF2LUpwdjNUUnJ4QnI1d0tEYlNYdHdVMy1BY251ckNVVHdMUDZmWmpEaTdCcVNpSkNfVDY0UERLZkMyNVJna0Jldk84V1pHSDRFSGhhclpXNDhkQ09OMUN4S1RqWnZJSDkyVDdLOUJSY1l4MXY5aXRIUmnSAcwBQVVfeXFMTzdfRk9DclhjSkFLYTM5bVJIbDFqNmJDYlpjVEsyYzhPcFVWRTdBQWxhTDNUT3k1WGp5NXhacW1FYmlKWGEzWktlZUtsSkhFRlZXcm4tbWI3bzVxdi1KcHYzVFJyeEJyNXdLRGJTWHR3VTMtQWNudXJDVVR3TFA2ZlpqRGk3QnFTaUpDX1Q2NFBES2ZDMjVSZ2tCZXZPOFdaR0g0RUhoYXJaVzQ4ZENPTjFDeEtUalp2SUg5MlQ3SzlCUmNZeDF2OWl0SFJp?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-99b179069f9565",
+      "primary_theme": "AMD",
+      "related_themes": [],
+      "companies": [
+        "AMD"
+      ],
+      "headline": "AMD Beat Revenue at $11.5B and Data Center +107% — So Why Is the Stock Breaking $475 Support? - TradingKey",
+      "event_time": "2026-11-28T20:51:02+00:00",
+      "published_time": "2026-11-28T20:51:02+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620926+00:00",
+      "facts": [
+        "AMD Beat Revenue at $11.5B and Data Center +107% — So Why Is the Stock Breaking $475 Support? - TradingKey"
+      ],
+      "why_it_matters": "AMD yatırım tezinin ana sürücüleri: Instinct hızlandırıcı satışları; Veri merkezi pazar payı; Ürün yol haritası ve tedarik.",
+      "why_it_matters_en": "Key drivers of the AMD investment thesis: Instinct accelerator sales; Data-center market share; Product roadmap and supply.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "AMD için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning AMD passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Nvidia rekabeti",
+          "Brüt marj baskısı",
+          "Ürün geçiş riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Competition from Nvidia",
+          "Gross-margin pressure",
+          "Product-transition risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "TradingKey",
+          "title": "AMD Beat Revenue at $11.5B and Data Center +107% — So Why Is the Stock Breaking $475 Support? - TradingKey",
+          "published_at": "2026-11-28T20:51:02+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmRrYmg3UkxpS2lQbTVacmZ0MG5Vc05uYXFDTEMwZmhyOXhIZzRkNldCSFZvbFNnTktScWF4NHl4blM5ZmNSUVNVNTVzRGN2Y2VUbndvVXVpaUVzU1VjY2VEY2hmbmdjNmNBcTgzMlBIUlB4Wmdxa0hNZUdRWWpYemhUaFp3OHBVWVl6ODFXMXh4WW9McXJTdWY0OXhkNlVsOWUtUkRNMjZpLXpCcUM4UmJfRTJ3dThRMnh4X0JxdXFnM0pBdlc2UHlZSkpKbVVGODhZY1pxT08?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-aab5b8245f91e3",
+      "primary_theme": "TSLA",
+      "related_themes": [],
+      "companies": [
+        "TSLA"
+      ],
+      "headline": "Ford Just Started Fathom LFP Battery Production In Michigan. It's A Big Deal - InsideEVs",
+      "event_time": "2026-11-28T16:05:55+00:00",
+      "published_time": "2026-11-28T16:05:55+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.620997+00:00",
+      "facts": [
+        "Ford Just Started Fathom LFP Battery Production In Michigan. It's A Big Deal - InsideEVs"
+      ],
+      "why_it_matters": "Tesla yatırım tezinin ana sürücüleri: Araç teslimatları ve fiyatlama; Otonomi ve yapay zeka gelir potansiyeli; Enerji depolama büyümesi.",
+      "why_it_matters_en": "Key drivers of the Tesla investment thesis: Vehicle deliveries and pricing; Autonomy and AI revenue potential; Energy-storage growth.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Tesla için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Tesla passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Marj baskısı",
+          "Talep ve rekabet",
+          "Regülasyon ve uygulama riski",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "Margin pressure",
+          "Demand and competition",
+          "Regulatory and execution risk",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "InsideEVs",
+          "title": "Ford Just Started Fathom LFP Battery Production In Michigan. It's A Big Deal - InsideEVs",
+          "published_at": "2026-11-28T16:05:55+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEQwbTB6Z2JwTDhxaUViZ0pBQjNmTmxUem9BZDF2QmJMYW96VFh5S3JKTzRkSk45RzJINi1UTUhReWRUbmVvRmdxcHNXQ0lXbmRhVzZSTFZTMkxwMTFFbk5JSnYxeEFTTXNzcmlhSlJmUzlKUzczaXNvZVdYZnpQMG1hRko?oc=5",
+          "primary_source": false
+        }
+      ]
+    },
+    {
+      "event_id": "evt-3636615acc196b",
+      "primary_theme": "VRT",
+      "related_themes": [],
+      "companies": [
+        "VRT"
+      ],
+      "headline": "From pilot to production: Three enterprise AI infrastructure decisions that matter - Data Center Dynamics",
+      "event_time": "2026-11-28T16:02:30+00:00",
+      "published_time": "2026-11-28T16:02:30+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.621023+00:00",
+      "facts": [
+        "From pilot to production: Three enterprise AI infrastructure decisions that matter - Data Center Dynamics"
+      ],
+      "why_it_matters": "Vertiv yatırım tezinin ana sürücüleri: Veri merkezi güç ve soğutma siparişleri; Sipariş birikimi; Fiyatlama ve marj.",
+      "why_it_matters_en": "Key drivers of the Vertiv investment thesis: Data-center power and cooling orders; Order backlog; Pricing and margins.",
+      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+      "thesis_impact": "THESIS_UNCHANGED",
+      "research_view": {
+        "rating": "NEUTRAL",
+        "time_horizon": "Orta-Uzun vadeli",
+        "time_horizon_en": "Medium to long term",
+        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
+        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
+        "reasons": [
+          "Vertiv için son 24 saatte önem filtresini geçen gelişme"
+        ],
+        "reasons_en": [
+          "A development concerning Vertiv passed the materiality filter in the last 24 hours"
+        ],
+        "risks": [
+          "Yüksek değerleme",
+          "Tedarik ve proje uygulaması",
+          "Sipariş normalleşmesi",
+          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
+        ],
+        "risks_en": [
+          "High valuation",
+          "Supply and project execution",
+          "Order normalization",
+          "A headline alone does not fully measure the financial effect"
+        ]
+      },
+      "risk_badge": "GROWTH",
+      "confidence": "MEDIUM",
+      "sources": [
+        {
+          "source_type": "SECONDARY_NEWS",
+          "publisher": "Data Center Dynamics",
+          "title": "From pilot to production: Three enterprise AI infrastructure decisions that matter - Data Center Dynamics",
+          "published_at": "2026-11-28T16:02:30+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEh5MWxIcXlBbWc5bTJpdVpvcWtuQlhnMGpPd1VUTTdDRDB0X0ZQRTFSV3ZESm4tWVdBc05LY1Z4aTRaUWdsaUNUbEhvdmZ6NkZ3S3ZlOTVZR0I3aVlDMmRxTDBZazhvU1RyMnZBSHBHMEtXVFNQX290T09zeWlPT01XNi1OOWpReGxrdi1OSXZTajdnSlNNdG02b3dDVzN5OXEyTzJ6a0JVNVlYX2ZDd1Bta25Samc1Sl9HazFLYWhXdFRiWFVvNA?oc=5",
           "primary_source": false
         }
       ]
@@ -1686,9 +1857,9 @@
         "VRT"
       ],
       "headline": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week - TIKR.com",
-      "event_time": "2026-11-28T12:01:26+00:00",
-      "published_time": "2026-11-28T12:01:26+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885270+00:00",
+      "event_time": "2026-11-28T15:48:58+00:00",
+      "published_time": "2026-11-28T15:48:58+00:00",
+      "retrieved_time": "2026-11-29T14:30:57.621051+00:00",
       "facts": [
         "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week - TIKR.com"
       ],
@@ -1729,65 +1900,8 @@
           "source_type": "SECONDARY_NEWS",
           "publisher": "TIKR.com",
           "title": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week - TIKR.com",
-          "published_at": "2026-11-28T12:01:26+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekxOdkQyNWNqbVBTQ01jT3lfRy1SWW1xQjhua1Z4Y2JrSXlkRmpQTEtBNjRiTmFhRkVvZ21Fb0JVaVpDemlJc1ZDU1lMR1Fvc25WSjNJUUZRU1E1XzB6Z085MVpzVi01YUpKNXpqQ0RrWHBwdDBlYWhwUklwOXp4OUhLVVJFOFFZSjVmTUNaQkluTTh2RzMya1NudnU0ejF4UjUya2Y2Q0laQ1k4OGlnbnM2YzIyTFI4Z2F6VG91ZG05aHZkMDNJT1dUTGFVSnVueURfM1BuYU1zMXZMSkxSdS1lX1MwdFAxcVFsUkd5UjZVNU85aS1tcEdWN0ZtUE1ybExOU2Y5T3I1dw?oc=5",
-          "primary_source": false
-        }
-      ]
-    },
-    {
-      "event_id": "evt-5d7fff960c01ad",
-      "primary_theme": "LRCX",
-      "related_themes": [],
-      "companies": [
-        "LRCX"
-      ],
-      "headline": "India needs to ramp up chipmaking capacity, build semiconductor talent pool: Lam Research’s Raghavan - electronics.economictimes.indiatimes.com",
-      "event_time": "2026-11-28T00:55:38+00:00",
-      "published_time": "2026-11-28T00:55:38+00:00",
-      "retrieved_time": "2026-11-28T14:29:00.885299+00:00",
-      "facts": [
-        "India needs to ramp up chipmaking capacity, build semiconductor talent pool: Lam Research’s Raghavan - electronics.economictimes.indiatimes.com"
-      ],
-      "why_it_matters": "Lam Research yatırım tezinin ana sürücüleri: Yarı iletken ekipman harcamaları; HBM ve ileri bellek yatırımları; Servis gelirleri.",
-      "why_it_matters_en": "Key drivers of the Lam Research investment thesis: Semiconductor-equipment spending; HBM and advanced-memory investment; Service revenue.",
-      "investment_meaning": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-      "investment_meaning_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-      "thesis_impact": "THESIS_UNCHANGED",
-      "research_view": {
-        "rating": "NEUTRAL",
-        "time_horizon": "Orta-Uzun vadeli",
-        "time_horizon_en": "Medium to long term",
-        "summary": "Gelişme izlenmeli; tek başına pozisyon kararı üretmek için yeterli değildir.",
-        "summary_en": "The development should be monitored; it is not sufficient on its own to determine a position decision.",
-        "reasons": [
-          "Lam Research için son 24 saatte önem filtresini geçen gelişme"
-        ],
-        "reasons_en": [
-          "A development concerning Lam Research passed the materiality filter in the last 24 hours"
-        ],
-        "risks": [
-          "Çip yatırım döngüsü",
-          "Çin kısıtlamaları",
-          "Müşteri capex kesintileri",
-          "Haber başlığı finansal etkiyi tek başına tam olarak ölçmez"
-        ],
-        "risks_en": [
-          "Chip investment cycle",
-          "China restrictions",
-          "Customer capex cuts",
-          "A headline alone does not fully measure the financial effect"
-        ]
-      },
-      "risk_badge": "ESTABLISHED",
-      "confidence": "MEDIUM",
-      "sources": [
-        {
-          "source_type": "SECONDARY_NEWS",
-          "publisher": "electronics.economictimes.indiatimes.com",
-          "title": "India needs to ramp up chipmaking capacity, build semiconductor talent pool: Lam Research’s Raghavan - electronics.economictimes.indiatimes.com",
-          "published_at": "2026-11-28T00:55:38+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdTNTT1laWEJ0ekxaLXRxeTg4QmhtREU0UGMxT2phWE5jSVhzWExkYVp3Ukg3T2JES1NibzhDWnloM3NvbGRyU1JRNWZ1OHp6V0tlMmp3cGx6R3MwSHFjUzdTbnFMZFBpZzNaRXJkMlJmV1Z5S2dvRlpsN05nWXlrS0NtNTMtVmNZcTR6b0RRMUJlYklsNjhaU084SWdxbTNpS0pFU2VDSWlLLVJrZDZuMHY4SXptbkk1enZJY2lVdTMzQUFRZ2piUFE1Qjdockhfd0V2ejl0aXRsalMtNm91cUtFSkhzODc2T2RRbHZoc3NvMTlweHBMZ21lTndxYnRxaDNpaFY4TdIBjAJBVV95cUxQSGdhUEJWVHBFUGsxc2R4bDc5NVlwTXU1RXVTZ0FyTldqRGgzb01mNnNXZzNUUkx0dmdKWkhndHY2cUtxZmF3Sy1RZ2gweElnOU5abGpCV2I5aFF6X2Z1Tl83amoteDlrNzdqTGNJY0RUUnlwbVFyLUNOMV9SZzlISDZRR0pocXFXX2JNbUMyeGxQT2swS2txYm5ockEtbDJRWDBFWUIzR2xRUnhpWXdXRk5RaW1DanhYUWU4SDhQYzRTeWJPd1JDU2ZMU0dHdjVWajd3MGdEWUp5Wnl6LXBjVkVGOVVHMGZteTJTVzg4NE9DaG1fcktzOE9TdU1nMVlCSW03U2tUTVRNTjB5?oc=5",
+          "published_at": "2026-11-28T15:48:58+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZWZxMDkwMUM1ZVBtLWVJTU9wVk9kWnFieTQ5ZnpudG5EUnFtMmFaTXpyVEVBd25xUjYzRXN4eEtpY1YwZUN5ckt4ZVFFdW1ReUhudndvaHdOZ18yU3pwTGl3ZTlVRThkaWs2SG9lXzZHU1d3Q0NVcllDaWh0bmltSXg3dVhFcV9oX2pEdEFPVHZJVDNKaE9sMjM2OXp0MnNXenJNb092Vkd2T3FQMTRhX19BVWxlTmFZMURqZnpkeXJtYmltSmhkdjA4dFZRcXBSV1A1bmlhWENGNUtNQk50UDdvdVg?oc=5",
           "primary_source": false
         }
       ]
@@ -2107,8 +2221,8 @@
       "company": "Nvidia",
       "sector": "GPU ve AI Çipleri",
       "sector_en": "GPUs and AI Chips",
-      "rating": "NEGATIVE",
-      "thesis_impact": "THESIS_WEAKENED",
+      "rating": "NEUTRAL",
+      "thesis_impact": "THESIS_UNCHANGED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
@@ -2139,9 +2253,9 @@
         "Supply and customer concentration"
       ],
       "latest_event_headlines": [
-        "Nvidia Expects Physical AI Revenue To Top $25 Billion In Fiscal 2027 - Dataconomy",
-        "X post makes unverified Nvidia revenue claim over US chip export enforcement - Digg",
-        "Nvidia's $130 Billion Target Hinges on Data Center Execution as Governance Questions Linger - ad-hoc-news.de"
+        "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
+        "GOP, Trump on course to clash over chip export controls - The Hill",
+        "Huang to Testify on AI Chip Export Controls - Wisevoter"
       ],
       "price_context": {
         "currency": "USD",
@@ -2191,9 +2305,9 @@
         "Regulatory and execution risk"
       ],
       "latest_event_headlines": [
-        "Verdant Solar Grows Quarterly Revenue 14% to RM22.9 Million as Profit Before Tax Rises 28% - FinancialContent",
-        "LG to Supply Tesla With US$4.3 Billion of Batteries - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-        "Lithium-Ion Battery Market to Reach $368 Billion by 2031 - EVXL.co"
+        "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows - Crypto Briefing",
+        "Texas Democrats Eye SpaceX: 456 Launches, $24B Data Center - shattered.io",
+        "Ford Just Started Fathom LFP Battery Production In Michigan. It's A Big Deal - InsideEVs"
       ],
       "price_context": {
         "currency": "USD",
@@ -2211,8 +2325,8 @@
       "company": "Alphabet",
       "sector": "Bulut ve Yapay Zeka",
       "sector_en": "Cloud and AI",
-      "rating": "NEGATIVE",
-      "thesis_impact": "THESIS_WEAKENED",
+      "rating": "NEUTRAL",
+      "thesis_impact": "THESIS_UNCHANGED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
@@ -2243,9 +2357,9 @@
         "AI competition"
       ],
       "latest_event_headlines": [
-        "Broadcom Loses $191 Billion After Report Of Google TPU Order Cuts - Dataconomy",
-        "Google’s $15 Billion Investment in Malaysia: What’s Behind the Expansion? - Cloud Wars",
-        "Google Seeks More SpaceX Computing Capacity Beyond $920 Million Monthly Deal - ascendants.in"
+        "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop - Benzinga",
+        "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey",
+        "Microsoft (MSFT) Surged 8% After Earnings - Azure Hit 43%, Copilot 30M Seats, Capex Steady - TradingKey"
       ],
       "price_context": {
         "currency": "USD",
@@ -2295,9 +2409,9 @@
         "Consumer demand"
       ],
       "latest_event_headlines": [
-        "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill? - Yahoo Finance",
-        "FCC Clears Elon Musk's SpaceX to Launch 1 Million Satellites for Space-Based Data Centers - Breitbart News",
-        "FCC authorizes SpaceX to launch up to a million data center satellites - Pasquale Pillitteri"
+        "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal",
+        "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times",
+        "Abilene contractors say AI data centers are drawing away workers with higher pay - Superpower Daily"
       ],
       "price_context": {
         "currency": "USD",
@@ -2315,8 +2429,8 @@
       "company": "AMD",
       "sector": "GPU ve AI Çipleri",
       "sector_en": "GPUs and AI Chips",
-      "rating": "NEUTRAL",
-      "thesis_impact": "THESIS_UNCHANGED",
+      "rating": "POSITIVE",
+      "thesis_impact": "THESIS_STRENGTHENED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
@@ -2347,9 +2461,9 @@
         "Product-transition risk"
       ],
       "latest_event_headlines": [
-        "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock? - The Globe and Mail",
-        "AMD Earnings Date: When Does AMD Report Earnings? Time, Results History and Stock Reaction - MEXC",
-        "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here's What It Could Mean for the Stock - 24/7 Wall St."
+        "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
+        "5,733 Shares in Advanced Micro Devices, Inc. $AMD Bought by Quantitative Investment Management LLC - MarketBeat",
+        "AMD Beat Revenue at $11.5B and Data Center +107% — So Why Is the Stock Breaking $475 Support? - TradingKey"
       ],
       "price_context": {
         "currency": "USD",
@@ -2399,9 +2513,9 @@
         "High expectations and valuation"
       ],
       "latest_event_headlines": [
-        "Marvell Is Now Worth About as Much as Its $115 Billion Lumentum Deal, With $117.93 the Floor Before Earnings - TradingKey",
-        "AI Earnings Week Ahead: Marvell, Salesforce, Snowflake - FourWeekMBA",
-        "Marvell, Broadcom and Micron report in December, shares down up to 42% since guidance - Techi"
+        "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report - TradingKey",
+        "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+        "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close - TradingKey"
       ],
       "price_context": {
         "currency": "USD",
@@ -2419,8 +2533,8 @@
       "company": "Lam Research",
       "sector": "Yarı İletken Ekipmanı",
       "sector_en": "Semiconductor Equipment",
-      "rating": "NEUTRAL",
-      "thesis_impact": "THESIS_UNCHANGED",
+      "rating": "POSITIVE",
+      "thesis_impact": "THESIS_STRENGTHENED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
@@ -2451,7 +2565,7 @@
         "Customer capex cuts"
       ],
       "latest_event_headlines": [
-        "India needs to ramp up chipmaking capacity, build semiconductor talent pool: Lam Research’s Raghavan - electronics.economictimes.indiatimes.com"
+        "Atlassian Stock And 2 US Growth Names Tied To The Automation Profit Trend - Simply Wall St"
       ],
       "price_context": {
         "currency": "USD",
@@ -2501,9 +2615,9 @@
         "Stock-based compensation"
       ],
       "latest_event_headlines": [
-        "Palantir Stock (PLTR) Jumps Nearly 5% After Poland Signs $300 Million Maven AI Defense Contract - TipRanks",
-        "Poland signs major $300 million contract with Palantir over five years: What to know - The News International",
-        "Poland To Sign AI Decision-support Software Contract With Palantir - Dataconomy"
+        "Palantir FDP contract to end in March 2029 - Healthcare Management Magazine",
+        "Europe has no alternative to Palantir, says Alex Karp after Poland's $300M Maven deal - Dealroom",
+        "Palantir Q2 2026: Revenue $1.935B (+93%), U.S. Commercial Surge 149%, Rule of 40 Reaches 155%, Stock Extends Breakout - TradingKey"
       ],
       "price_context": {
         "currency": "USD",
@@ -2553,7 +2667,7 @@
         "High investment requirements"
       ],
       "latest_event_headlines": [
-        "Equinix (EQIX) Lifts Guidance Again, Is AI Demand Already Priced In? - Simply Wall St"
+        "$500 Million Renewable Energy Bet Signals Brazil's Data Center Ambitions As Market Eyes $8 Billion By 2031 - Foreign Policy Journal"
       ],
       "price_context": {
         "currency": "USD",
@@ -2603,7 +2717,7 @@
         "Project-delivery risk"
       ],
       "latest_event_headlines": [
-        "DNB boosts 5G network capacity following RM5.2 billion financing - Traders Union"
+        "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027 (NASDAQ:DTCR) - Seeking Alpha"
       ],
       "price_context": {
         "currency": "USD",
@@ -2625,13 +2739,13 @@
       "thesis_impact": "THESIS_UNCHANGED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
-      "confidence": "MEDIUM",
+      "confidence": "HIGH",
       "risk_badge": "GROWTH",
-      "summary": "Son 24 saatte önem eşiğini geçen şirkete özgü yeni gelişme bulunmadı. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
-      "summary_en": "No new company-specific development passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
+      "summary": "Son 24 saatte 1 önem eşiğini geçen gelişme bulundu. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
+      "summary_en": "1 company-specific developments passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
       "performance_context": "252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
       "performance_context_en": "The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
-      "material_event_count": 0,
+      "material_event_count": 1,
       "key_drivers": [
         "NAND fiyat döngüsü",
         "Kurumsal depolama talebi",
@@ -2652,7 +2766,9 @@
         "Excess capacity",
         "Competition and technology transition"
       ],
-      "latest_event_headlines": [],
+      "latest_event_headlines": [
+        "Roundhill Memory ETF Sheds $2.3 Billion in November as Four-Month Redemption Streak Deepens - BigGo Finance"
+      ],
       "price_context": {
         "currency": "USD",
         "price": 94.39,
@@ -2675,11 +2791,11 @@
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
       "risk_badge": "GROWTH",
-      "summary": "Son 24 saatte 3 önem eşiğini geçen gelişme bulundu. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
-      "summary_en": "3 company-specific developments passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
+      "summary": "Son 24 saatte 2 önem eşiğini geçen gelişme bulundu. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
+      "summary_en": "2 company-specific developments passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
       "performance_context": "252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
       "performance_context_en": "The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
-      "material_event_count": 3,
+      "material_event_count": 2,
       "key_drivers": [
         "Veri merkezi güç ve soğutma siparişleri",
         "Sipariş birikimi",
@@ -2701,8 +2817,7 @@
         "Order normalization"
       ],
       "latest_event_headlines": [
-        "3 Growth Stocks With Earnings Growth Up To 86% To Watch - Yahoo Finance",
-        "Vertiv (VRT) Down 29.5% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+        "From pilot to production: Three enterprise AI infrastructure decisions that matter - Data Center Dynamics",
         "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week - TIKR.com"
       ],
       "price_context": {
@@ -2725,13 +2840,13 @@
       "thesis_impact": "THESIS_UNCHANGED",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
-      "confidence": "HIGH",
+      "confidence": "MEDIUM",
       "risk_badge": "ESTABLISHED",
-      "summary": "Son 24 saatte 2 önem eşiğini geçen gelişme bulundu. Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
-      "summary_en": "2 company-specific developments passed the materiality threshold in the last 24 hours. Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
+      "summary": "Son 24 saatte önem eşiğini geçen şirkete özgü yeni gelişme bulunmadı. Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
+      "summary_en": "No new company-specific development passed the materiality threshold in the last 24 hours. Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
       "performance_context": "Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
       "performance_context_en": "Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
-      "material_event_count": 2,
+      "material_event_count": 0,
       "key_drivers": [
         "Nükleer üretim ve kapasite fiyatları",
         "Veri merkezi PPA anlaşmaları",
@@ -2752,10 +2867,7 @@
         "Commodity and capacity prices",
         "Contract approvals"
       ],
-      "latest_event_headlines": [
-        "Constellation Energy Raises Full-Year Earnings Guidance - Wisevoter",
-        "Constellation Energy raises 2026 earnings guida... - Pluang"
-      ],
+      "latest_event_headlines": [],
       "price_context": {
         "currency": "USD",
         "price": 238.1,
@@ -2804,7 +2916,7 @@
         "Plant-operating risk"
       ],
       "latest_event_headlines": [
-        "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It - TIKR.com"
+        "Vistra (VST) Q3 2026 Earnings Call Transcript - Fortune"
       ],
       "price_context": {
         "currency": "USD",
@@ -2826,13 +2938,13 @@
       "thesis_impact": "INSUFFICIENT_EVIDENCE",
       "time_horizon": "Orta-Uzun vadeli",
       "time_horizon_en": "Medium to long term",
-      "confidence": "MEDIUM",
+      "confidence": "HIGH",
       "risk_badge": "SPECULATIVE",
-      "summary": "Son 24 saatte önem eşiğini geçen şirkete özgü yeni gelişme bulunmadı. Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
-      "summary_en": "No new company-specific development passed the materiality threshold in the last 24 hours. Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
+      "summary": "Son 24 saatte 3 önem eşiğini geçen gelişme bulundu. Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
+      "summary_en": "3 company-specific developments passed the materiality threshold in the last 24 hours. Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
       "performance_context": "Hem 252 hem 21 işlem günlük trend negatif; fiyat baskısı sürüyor ve tez yeniden doğrulanmalıdır.",
       "performance_context_en": "Both the 252- and 21-trading-day trends are negative; price pressure persists and the thesis should be revalidated.",
-      "material_event_count": 0,
+      "material_event_count": 3,
       "key_drivers": [
         "Ticari proje sözleşmeleri",
         "Regülasyon ve lisans ilerlemesi",
@@ -2853,7 +2965,11 @@
         "Project cancellation or delay",
         "Equity dilution"
       ],
-      "latest_event_headlines": [],
+      "latest_event_headlines": [
+        "South Korea's Export-Import Bank to Provide 700 Billion Won for Doosan Enerbility's SMR Plant - 파이낸셜뉴스",
+        "South Korea's Export-Import Bank Backs Doosan Enerbility's Dedicated SMR Plant With ₩700 Billion - BigGo Finance",
+        "Korea Eximbank to Provide KRW 700 Billion for Doosan Enerbility's New SMR Production Facility - 아시아경제"
+      ],
       "price_context": {
         "currency": "USD",
         "price": 3.48,
@@ -2972,11 +3088,11 @@
       "time_horizon_en": "Medium to long term",
       "confidence": "HIGH",
       "risk_badge": "SPECULATIVE",
-      "summary": "Son 24 saatte 1 önem eşiğini geçen gelişme bulundu. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
-      "summary_en": "1 company-specific developments passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
+      "summary": "Son 24 saatte 2 önem eşiğini geçen gelişme bulundu. 252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
+      "summary_en": "2 company-specific developments passed the materiality threshold in the last 24 hours. The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
       "performance_context": "252 işlem günlük trend pozitif, son 21 işlem gününde düzeltme var; bunun kâr realizasyonu mu yoksa tez zayıflaması mı olduğu izlenmelidir.",
       "performance_context_en": "The 252-trading-day trend is positive, but the last 21 trading days show a correction; determine whether this is profit-taking or a weakening thesis.",
-      "material_event_count": 1,
+      "material_event_count": 2,
       "key_drivers": [
         "NASA ve ticari sözleşmeler",
         "Görev başarısı ve fırlatma takvimi",
@@ -2998,7 +3114,8 @@
         "Equity dilution"
       ],
       "latest_event_headlines": [
-        "Intuitive Machines (LUNR) Stock Looks Fully Priced After Fresh NASA Contract News - Yahoo! Finance Canada"
+        "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - Yahoo Finance",
+        "DELL Stock Heads For Worst Month Since 2021: Morningstar Sees Risk Ahead For Dell Despite AI-Led Earnings Beat - Stocktwits"
       ],
       "price_context": {
         "currency": "USD",
@@ -3013,8 +3130,7 @@
     }
   ],
   "no_material_news_tickers": [
-    "SNDK",
-    "SMR",
+    "CEG",
     "TSM",
     "TTRAK"
   ],
