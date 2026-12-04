@@ -237,9 +237,9 @@ ALAR,Alarum Technologies Ltd. - American Depositary Shares,stock,Depositary Shar
 ALCO,"Alico, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 ALDX,"Aldeyra Therapeutics, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
 ALEC,"Alector, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
-ALF,Centurion Acquisition Corp. - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,N,100
-ALFUU,Centurion Acquisition Corp. - Unit,stock,Unit,Nasdaq Global Market,N,100
-ALFUW,Centurion Acquisition Corp. - Warrant,stock,Warrant,Nasdaq Global Market,N,100
+ALF,Centurion Acquisition Corp. - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,E,100
+ALFUU,Centurion Acquisition Corp. - Unit,stock,Unit,Nasdaq Global Market,E,100
+ALFUW,Centurion Acquisition Corp. - Warrant,stock,Warrant,Nasdaq Global Market,E,100
 ALGM,"Allegro MicroSystems, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 ALGN,"Align Technology, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 ALGS,"Aligos Therapeutics, Inc. - Common stock",stock,Common Stock,Nasdaq Capital Market,N,100
@@ -386,7 +386,7 @@ APXT,Apex Treasury Corporation - Class A Ordinary Share,stock,Ordinary Share,Nas
 APXTU,Apex Treasury Corporation - Units,stock,Unit,Nasdaq Global Market,N,100
 APXTW,Apex Treasury Corporation - Warrants,stock,Warrant,Nasdaq Global Market,N,100
 APYX,Apyx Medical Corporation - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
-AQB,"AquaBounty Technologies, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
+AQB,"AquaBounty Technologies, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
 AQLG,HCM Large Cap Growth ETF,etf,ETF,Nasdaq Global Market,N,100
 AQMS,"Aqua Metals, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 AQST,"Aquestive Therapeutics, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -624,7 +624,7 @@ BEAGU,Bold Eagle Acquisition Corp. - Units,stock,Unit,Nasdaq Global Market,N,100
 BEAM,Beam Therapeutics Inc. - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 BEAT,"Heartbeam, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
 BEDY,BNY Mellon Enhanced Dividend and Income ETF,etf,ETF,Nasdaq Global Market,N,100
-BEEM,Beam Global - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
+BEEM,Beam Global - Common Stock,stock,Common Stock,Nasdaq Capital Market,D,100
 BEEP,Mobile Infrastructure Corporation - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
 BEEX,The Beehive ETF,etf,ETF,Nasdaq Global Market,N,100
 BEEZ,Honeytree U.S. Equity ETF,etf,ETF,Nasdaq Global Market,N,100
@@ -902,13 +902,13 @@ BYND,"Beyond Meat, Inc. - Common stock",stock,Common Stock,Nasdaq Global Select 
 BYRN,"Byrna Technologies, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 BYSI,"BeyondSpring, Inc. - Ordinary Shares",stock,Ordinary Share,Nasdaq Capital Market,D,100
 BZ,KANZHUN LIMITED - American Depository Shares,stock,Nasdaq Listed Security,Nasdaq Global Select Market,N,100
-BZAI,"Blaize Holdings, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,D,100
-BZAIW,"Blaize Holdings, Inc. - Warrant",stock,Warrant,Nasdaq Capital Market,N,100
+BZAI,"Blaize Holdings, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,H,100
+BZAIW,"Blaize Holdings, Inc. - Warrant",stock,Warrant,Nasdaq Capital Market,E,100
 BZFD,"BuzzFeed, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 BZUN,Baozun Inc. - American Depositary Shares,stock,Depositary Share,Nasdaq Global Select Market,N,100
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",stock,Ordinary Share,Nasdaq Capital Market,N,100
 CABA,"Cabaletta Bio, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
-CABR,"Caring Brands, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
+CABR,"Caring Brands, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 CAC,Camden National Corporation - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 CACC,Credit Acceptance Corporation - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,40
 CADL,"Candel Therapeutics, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -982,7 +982,6 @@ CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,stock,Ordinary Share,N
 CCFE,Concourse Capital Focused Equity ETF,etf,ETF,Nasdaq Global Market,N,100
 CCG,Cheche Group Inc. - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 CCGWW,Cheche Group Inc. - Warrant,stock,Warrant,Nasdaq Capital Market,N,100
-CCHH,CCH Holdings Ltd - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 CCHP,Global X China Semiconductor ETF,etf,ETF,Nasdaq Global Market,N,100
 CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,N,100
 CCIIU,Cohen Circle Acquisition Corp. II - Unit,stock,Unit,Nasdaq Global Market,N,100
@@ -1215,7 +1214,6 @@ CPAG,F/m Compoundr U.S. Aggregate Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 CPB,The Campbell's Company - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 CPBI,"Central Plains Bancshares, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 CPHC,Canterbury Park Holding Corporation - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
-CPHY,F/m Compoundr High Yield Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 CPIX,Cumberland Pharmaceuticals Inc. - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 CPLS,AB Core Plus Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 CPOP,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",stock,Ordinary Share,Nasdaq Capital Market,N,100
@@ -1240,7 +1238,7 @@ CRBP,"Corbus Pharmaceuticals Holdings, Inc. - Common Stock",stock,Common Stock,N
 CRBU,"Caribou Biosciences, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,D,100
 CRCG,Leverage Shares 2X Long CRCL Daily ETF,etf,ETF,Nasdaq Global Market,N,100
 CRCT,"Cricut, Inc. - Class A common stock",stock,Common Stock,Nasdaq Global Select Market,N,100
-CRDF,"Cardiff Oncology, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
+CRDF,"Cardiff Oncology, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
 CRDL,Cardiol Therapeutics Inc. - Class A Common Shares,stock,Common Stock,Nasdaq Capital Market,N,100
 CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,stock,Ordinary Share,Nasdaq Global Select Market,N,100
 CRE,Cre8 Enterprise Limited - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
@@ -1399,7 +1397,7 @@ DFLI,Dragonfly Energy Holdings Corp - Common Stock,stock,Common Stock,Nasdaq Cap
 DFLIW,Dragonfly Energy Holdings Corp - Warrant,stock,Warrant,Nasdaq Capital Market,D,100
 DFNS,T3 Defense Inc. - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
 DFNSW,T3 Defense Inc. - Warrants,stock,Warrant,Nasdaq Capital Market,N,100
-DFSC,"DEFSEC Technologies Inc. - common stock, no R/S concurrent with offering",stock,Common Stock,Nasdaq Capital Market,D,100
+DFSC,"DEFSEC Technologies Inc. - common stock, no R/S concurrent with offering",stock,Common Stock,Nasdaq Capital Market,N,100
 DFSCW,DEFSEC Technologies Inc. - warrant,stock,Warrant,Nasdaq Capital Market,N,100
 DFTX,"Definium Therapeutics, Inc.  - Common Shares",stock,Common Stock,Nasdaq Global Select Market,N,100
 DGCB,Dimensional Global Credit ETF,etf,ETF,Nasdaq Global Market,N,100
@@ -1569,7 +1567,7 @@ EGHAR,EGH Acquisition Corp. - rights,stock,Right,Nasdaq Global Market,N,100
 EGHAU,EGH Acquisition Corp. - Unit,stock,Unit,Nasdaq Global Market,N,100
 EGHT,8x8 Inc - Common stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 EH,EHang Holdings Limited - ADS,stock,Nasdaq Listed Security,Nasdaq Global Market,N,100
-EHGO,Eshallgo Inc. - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
+EHGO,Eshallgo International Inc - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 EHLD,Euroholdings Ltd. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 EHLS,Even Herd Long Short ETF,etf,ETF,Nasdaq Global Market,N,100
 EHTH,"eHealth, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,D,100
@@ -1749,6 +1747,7 @@ FBIZ,"First Business Financial Services, Inc. - Common Stock",stock,Common Stock
 FBL,GraniteShares 2x Long META Daily ETF,etf,ETF,Nasdaq Global Market,N,100
 FBLA,"FB Bancorp, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 FBLG,"FibroBiologics, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
+FBLLU,Football Manager SPAC Inc. - Units,stock,Unit,Nasdaq Global Market,N,100
 FBNC,First Bancorp - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 FBOT,Fidelity Disruptive Automation ETF,etf,ETF,Nasdaq Global Market,N,100
 FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -1793,6 +1792,7 @@ FDT,First Trust Developed Markets Ex-US AlphaDEX Fund,etf,ETF,Nasdaq Global Mark
 FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,etf,ETF,Nasdaq Global Market,N,100
 FDTX,Fidelity Disruptive Technology ETF,etf,ETF,Nasdaq Global Market,N,100
 FDUS,Fidus Investment Corporation - Closed End Fund,stock,Closed-End Fund,Nasdaq Global Select Market,N,100
+FDVS,Foodverse Holding Limited - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 FEAM,"5E Advanced Materials, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 FEBO,Fenbo Holdings Limited - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,D,100
 FEIM,"Frequency Electronics, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -1898,7 +1898,7 @@ FNK,First Trust Mid Cap Value AlphaDEX Fund,etf,ETF,Nasdaq Global Market,N,100
 FNKO,"Funko, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 FNLC,"First Bancorp, Inc (ME) - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 FNRN,First Northern Community Bancorp - Common stock,stock,Common Stock,Nasdaq Capital Market,N,100
-FNUC,Frontier Nuclear and Minerals Inc. - Common Shares,stock,Common Stock,Nasdaq Capital Market,E,100
+FNUC,Frontier Nuclear and Minerals Inc. - Common Shares,stock,Common Stock,Nasdaq Capital Market,H,100
 FNWB,First Northwest Bancorp - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
 FNWD,Finward Bancorp - common stock,stock,Common Stock,Nasdaq Capital Market,N,100
 FNX,First Trust Mid Cap Core AlphaDEX Fund,etf,ETF,Nasdaq Global Market,N,100
@@ -2621,7 +2621,7 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",stock,Warrant,Nasdaq
 IPW,iPower Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 IPWR,Ideal Power Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 IPX,IperionX Limited - American Depositary Share,stock,Depositary Share,Nasdaq Capital Market,N,100
-IQ,"iQIYI, Inc. - American Depositary Shares",stock,Depositary Share,Nasdaq Global Select Market,N,100
+IQ,"iQIYI, Inc. - American Depositary Shares",stock,Depositary Share,Nasdaq Global Select Market,D,100
 IQGR,Astoria International Quality Growth Kings ETF,etf,ETF,Nasdaq Global Market,N,100
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,stock,Depositary Share,Nasdaq Global Select Market,N,100
 IQMXW,IQM Quantum Computers Oyj - Warrants to purchase American Depositary Shares,stock,Warrant,Nasdaq Global Select Market,N,100
@@ -3555,7 +3555,7 @@ NWL,Newell Brands Inc. - Common Stock,stock,Common Stock,Nasdaq Global Select Ma
 NWPX,"NWPX Infrastructure, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 NWS,News Corporation - Class B Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 NWSA,News Corporation - Class A Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
-NWTG,"Newton Golf Company, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
+NWTG,"Newton Golf Company, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 NXAT,Nexus Advanced Technologies Inc. - Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,D,100
 NXATW,Nexus Advanced Technologies Inc. - Warrant,stock,Warrant,Nasdaq Capital Market,D,100
 NXDR,"Nextdoor Holdings, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
@@ -3735,7 +3735,6 @@ OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,stock,Nasdaq Listed Secur
 OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",stock,Preferred,Nasdaq Global Select Market,N,100
 OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,stock,Preferred,Nasdaq Global Select Market,N,100
 OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",stock,Preferred,Nasdaq Global Select Market,N,100
-OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,stock,Nasdaq Listed Security,Nasdaq Global Select Market,N,100
 OXSQ,Oxford Square Capital Corp. - Closed End Fund,stock,Closed-End Fund,Nasdaq Global Select Market,N,100
 OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,stock,Nasdaq Listed Security,Nasdaq Global Select Market,N,100
 OXSQH,Oxford Square Capital Corp. - 7.75% Notes due 2030,stock,Nasdaq Listed Security,Nasdaq Global Select Market,N,100
@@ -4215,7 +4214,7 @@ RDZN,"Roadzen, Inc. - Ordinary Shares",stock,Ordinary Share,Nasdaq Global Market
 RDZNW,"Roadzen, Inc. - Warrants",stock,Warrant,Nasdaq Capital Market,N,100
 REAL,"The RealReal, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 REAX,Real REMAX Group Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
-REBN,"Reborn Coffee, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
+REBN,"Reborn Coffee, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,H,100
 RECT,Rectitude Holdings Ltd - Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 REFI,"Chicago Atlantic Real Estate Finance, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
 REFR,Research Frontiers Incorporated - Common Stock,stock,Common Stock,Nasdaq Capital Market,D,100
@@ -4515,7 +4514,7 @@ SHPU,Direxion Daily SHOP Bull 2X ETF,etf,ETF,Nasdaq Global Market,N,100
 SHRY,First Trust Bloomberg Shareholder Yield ETF,etf,ETF,Nasdaq Global Market,N,100
 SHY,iShares 1-3 Year Treasury Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 SIBN,"SI-BONE, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
-SIDU,"Sidus Space, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
+SIDU,"Sidus Space, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Capital Market,E,100
 SIEB,Siebert Financial Corp. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 SIFY,Sify Technologies Limited - American Depository Shares,stock,Nasdaq Listed Security,Nasdaq Capital Market,N,100
 SIGA,SIGA Technologies Inc. - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
@@ -4959,7 +4958,7 @@ TORO,Toro Corp. - Common Shares,stock,Common Stock,Nasdaq Capital Market,N,100
 TOUR,Tuniu Corporation - American Depositary Shares,stock,Depositary Share,Nasdaq Capital Market,N,100
 TOWN,Towne Bank - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 TOYO,"TOYO Co., Ltd - Ordinary Shares",stock,Ordinary Share,Nasdaq Capital Market,N,100
-TPCS,TechPrecision Corporation - Common stock,stock,Common Stock,Nasdaq Capital Market,N,100
+TPCS,TechPrecision Corporation - Common stock,stock,Common Stock,Nasdaq Capital Market,E,100
 TPG,TPG Inc. - Class A Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 TPGXL,TPG Inc. - 6.950% Fixed-Rate Junior Subordinated Notes due 2064,stock,Nasdaq Listed Security,Nasdaq Global Market,N,100
 TPLS,Thornburg Core Plus Bond ETF,etf,ETF,Nasdaq Global Market,N,100
