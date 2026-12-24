@@ -585,9 +585,6 @@ BBUL,GraniteShares 2x Long BB Daily ETF,etf,ETF,Nasdaq Global Market,N,100
 BCAL,California BanCorp - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 BCAX,Bicara Therapeutics Inc. - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,N,100
-BCCQU,Bleichroeder Acquisition Corp. III - Units,stock,Unit,Nasdaq Global Market,N,100
-BCCQW,Bleichroeder Acquisition Corp. III - Warrant,stock,Warrant,Nasdaq Global Market,N,100
 BCDA,"BioCardia, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
 BCFN,Baron Financials ETF,etf,ETF,Nasdaq Global Market,N,100
 BCG,"Binah Capital Group, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -776,7 +773,6 @@ BPYPM,"Brookfield Property Partners L.P. - 6.25% Class A Cumulative Redeemable P
 BPYPN,"Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3",stock,Unit,Nasdaq Global Select Market,N,100
 BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2",stock,Unit,Nasdaq Global Select Market,N,100
 BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,stock,Unit,Nasdaq Global Select Market,N,100
-BRAG,Bragg Gaming Group Inc. - Common Shares,stock,Common Stock,Nasdaq Global Select Market,D,100
 BRAI,Braiin Limited - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
 BRBI,BRBI BR Partners S.A. - ADSs,stock,Nasdaq Listed Security,Nasdaq Capital Market,N,100
 BRCB,"Black Rock Coffee Bar, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -1818,7 +1814,7 @@ FFBC,First Financial Bancorp. - Common Stock,stock,Common Stock,Nasdaq Global Se
 FFIN,"First Financial Bankshares, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
 FFIV,"F5, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,40
 FFM,Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
-FFR,FF EAI Robotics Ecosystem Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
+FFR,FF EAI Robotics Ecosystem Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,D,100
 FFTT,Masonglory Limited - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 FFUT,Fidelity Managed Futures ETF,etf,ETF,Nasdaq Global Market,N,100
 FGBI,"First Guaranty Bancshares, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
@@ -2620,6 +2616,9 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",stock,Warrant,Nasdaq
 IPW,iPower Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 IPWR,Ideal Power Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 IPX,IperionX Limited - American Depositary Share,stock,Depositary Share,Nasdaq Capital Market,N,100
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,N,100
+IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,stock,Unit,Nasdaq Global Market,N,100
+IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,stock,Warrant,Nasdaq Global Market,N,100
 IQ,"iQIYI, Inc. - American Depositary Shares",stock,Depositary Share,Nasdaq Global Select Market,D,100
 IQGR,Astoria International Quality Growth Kings ETF,etf,ETF,Nasdaq Global Market,N,100
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,stock,Depositary Share,Nasdaq Global Select Market,N,100
@@ -2781,8 +2780,8 @@ KIDZ,KIDZ AI Inc. - Class B Common Stock,stock,Common Stock,Nasdaq Capital Marke
 KIDZW,KIDZ AI Inc. - Warrants,stock,Warrant,Nasdaq Capital Market,N,100
 KINS,"Kingstone Companies, Inc - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 KIQQ,KraneShares InspereX Nasdaq Dynamic Buffered High Income Index ETF,etf,ETF,Nasdaq Global Market,N,100
-KITT,"Nauticus Robotics, Inc. - Common stock",stock,Common Stock,Nasdaq Capital Market,D,100
-KITTW,"Nauticus Robotics, Inc. - Warrant",stock,Warrant,Nasdaq Capital Market,D,100
+KITT,"Nauticus Robotics, Inc. - Common stock",stock,Common Stock,Nasdaq Capital Market,N,100
+KITTW,"Nauticus Robotics, Inc. - Warrant",stock,Warrant,Nasdaq Capital Market,N,100
 KLAC,KLA Corporation  - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 KLAG,Leverage Shares 2x Long KLAC Daily ETF,etf,ETF,Nasdaq Global Market,N,100
 KLIC,"Kulicke and Soffa Industries, Inc. - Common Stock",stock,Common Stock,Nasdaq Global Select Market,N,100
@@ -3571,6 +3570,7 @@ OABIW,"OmniAb, Inc. - Warrant",stock,Warrant,Nasdaq Capital Market,N,100
 OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,stock,Ordinary Share,Nasdaq Global Market,N,100
 OACCU,Oaktree Acquisition Corp. III Life Sciences - Unit,stock,Unit,Nasdaq Global Market,N,100
 OACCW,Oaktree Acquisition Corp. III Life Sciences - Warrant,stock,Warrant,Nasdaq Global Market,N,100
+OAKH,Oak Hill Bio Inc. - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Global Market,N,100
 OBAI,"Our Bond, Inc. - Common Stock",stock,Bond,Nasdaq Global Market,D,100
 OBAWU,Oxley Bridge Acquisition Limited - Unit,stock,Unit,Nasdaq Global Market,N,100
@@ -4031,7 +4031,7 @@ PTRN,Pattern Group Inc. - Series A Common Stock,stock,Common Stock,Nasdaq Global
 PUBM,"PubMatic, Inc. - Class A Common Stock",stock,Common Stock,Nasdaq Global Market,N,100
 PUI,Invesco Dorsey Wright Utilities Momentum ETF,etf,ETF,Nasdaq Global Market,N,100
 PUL,GraniteShares 2x Long P Daily ETF,etf,ETF,Nasdaq Global Market,N,100
-PULM,"Pulmatrix, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,D,100
+PULM,"Pulmatrix, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
 PUR,Defiance Daily Target 2X Long PURR ETF,etf,ETF,Nasdaq Global Market,N,100
 PURR,Hyperliquid Strategies Inc - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
 PUSA,Powerus Corporation - Common Stock,stock,Common Stock,Nasdaq Capital Market,N,100
@@ -4152,7 +4152,6 @@ QXQ,SGI Enhanced Nasdaq-100 ETF,etf,ETF,Nasdaq Global Market,N,100
 QYLD,Global X NASDAQ 100 Covered Call ETF,etf,ETF,Nasdaq Global Market,N,100
 QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,etf,ETF,Nasdaq Global Market,N,100
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,etf,ETF,Nasdaq Global Market,N,100
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 RACV,Research Alliance Corporation V - Ordinary Shares,stock,Ordinary Share,Nasdaq Capital Market,N,100
 RADD,AB US Research Advanced ETF,etf,ETF,Nasdaq Global Market,N,100
@@ -4813,7 +4812,7 @@ TBCVW,"Thunder Bridge Capital Partners V, Ltd. - Warrants",stock,Warrant,Nasdaq 
 TBIL,F/m US Treasury 3 Month Bill Fund,etf,ETF,Nasdaq Global Market,N,100
 TBLA,Taboola.com Ltd. - Ordinary Shares,stock,Ordinary Share,Nasdaq Global Select Market,N,100
 TBLD,Thornburg Income Builder Opportunities Trust - Closed End Fund,stock,Closed-End Fund,Nasdaq Global Select Market,N,100
-TC,Token Cat Limited - American Depositary Shares,stock,Depositary Share,Nasdaq Capital Market,N,100
+TC,Token Cat Limited - American Depositary Shares,stock,Depositary Share,Nasdaq Capital Market,D,100
 TCAN,21Shares Canton Network ETF,etf,ETF,Nasdaq Global Market,N,100
 TCBK,TriCo Bancshares - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 TCBS,"Texas Community Bancshares, Inc. - Common Stock",stock,Common Stock,Nasdaq Capital Market,N,100
@@ -5178,7 +5177,7 @@ VBCH,Vanguard Target Maturity 2034 Corporate Bond ETF,etf,ETF,Nasdaq Global Mark
 VBCI,Vanguard Target Maturity 2035 Corporate Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 VBCJ,Vanguard Target Maturity 2036 Corporate Bond ETF,etf,ETF,Nasdaq Global Market,N,100
 VBIL,Vanguard 0-3 Month Treasury Bill ETF,etf,ETF,Nasdaq Global Market,N,100
-VBIO,"Valion Bio, Inc. - Common stock",stock,Common Stock,Nasdaq Capital Market,N,100
+VBIO,"Valion Bio, Inc. - Common stock",stock,Common Stock,Nasdaq Capital Market,D,100
 VBNB,VanEck BNB ETF,etf,ETF,Nasdaq Global Market,N,100
 VC,Visteon Corporation - Common Stock,stock,Common Stock,Nasdaq Global Select Market,N,100
 VCEL,Vericel Corporation - Common Stock,stock,Common Stock,Nasdaq Global Market,N,100
